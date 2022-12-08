@@ -89,8 +89,6 @@ If you use multiple locale, you will also need to import necessary Flatpickr Loc
 interface Props { }
 
 interface State {
-  title: string;
-  subTitle: string;
   gridOptions?: GridOption;
   columnDefinitions: Column[];
   dataset: any[];
@@ -105,8 +103,6 @@ export default class Example1 extends React.Component<Props, State> {
     super(props);
 
     this.state = {
-      title: 'Example 1: Basic Grids',
-      subTitle: `Simple Grids with Fixed Sizes (800 x 225)`,
       gridOptions: undefined,
       columnDefinitions: [],
       dataset: [],
@@ -115,7 +111,7 @@ export default class Example1 extends React.Component<Props, State> {
 
   /* Define grid Options and Columns */
   defineGrid() {
-    this.columnDefinitions = [
+    const columnDefinitions = [
       { id: 'title', name: 'Title', field: 'title', sortable: true, minWidth: 100 },
       { id: 'duration', name: 'Duration (days)', field: 'duration', sortable: true, minWidth: 100 },
       { id: '%', name: '% Complete', field: 'percentComplete', sortable: true, minWidth: 100 },
@@ -123,7 +119,7 @@ export default class Example1 extends React.Component<Props, State> {
       { id: 'finish', name: 'Finish', field: 'finish', minWidth: 100 },
       { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', sortable: true, minWidth: 100 }
     ];
-    this.gridOptions = {
+    const gridOptions = {
       enableAutoResize: false,
       gridHeight: 600,
       gridWidth: 800,
@@ -131,14 +127,14 @@ export default class Example1 extends React.Component<Props, State> {
 
     this.setState((state: State) => ({
       ...state,
-      columnDefinitions: columns,
+      columnDefinitions,
       gridOptions,
       dataset: this.getData(),
     }));
   }
 
   getData() {
-    // mock a dataset
+    // mock some data, an array of objects
     this.dataset = [];
     for (let i = 0; i < 1000; i++) {
       const randomYear = 2000 + Math.floor(Math.random() * 10);
