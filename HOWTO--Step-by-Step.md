@@ -181,11 +181,11 @@ The last step is really to explore all the pages that are available in this Wiki
 - ... and much more, just explorer the Wikis through the sidebar index (on your right)
   - it gets updated very frequently, we usually mention any new/updated wikis in any new version release
 
-### 9. Get Started
+### 8. Get Started
 The best way to get started is to clone the [Slickgrid-React-Demos](https://github.com/ghiscoding/slickgrid-react-demos), it has multiple examples and it is also updated frequently since it is used for the GitHub Bootstrap 4 demo page. `Slickgrid-React` has 2 `Bootstrap` themes, you can see a demo of each one below.
 - [Bootstrap 5 demo](https://ghiscoding.github.io/slickgrid-react) / [examples repo](https://github.com/ghiscoding/slickgrid-react-demos) (with `I18N` Service)
 
-### 10. Add Optional Feature like Excel Export
+### 9. Add Optional Feature like Excel Export
 Starting with version 3.0.0, the Excel Export is now an optional package and if you want to use it then you'll need to install it via npm from the monorepo library with `npm install @slickgrid-universal/excel-export`. Refer to the [Excel Export - Wiki](https://github.com/ghiscoding/slickgrid-react/wiki/Export-to-Excel) for more info.
 
 Here's a quick list of some of these optional packages
@@ -194,10 +194,10 @@ Here's a quick list of some of these optional packages
 - [@slickgrid-universal/graphql](https://github.com/ghiscoding/slickgrid-universal/tree/master/packages/graphql)
 - [@slickgrid-universal/odata](https://github.com/ghiscoding/slickgrid-universal/tree/master/packages/odata)
 
-### 11. Missing Features? (fear not)
+### 10. Missing Features? (fear not)
 What if `Slickgrid-React` is missing feature(s) versus the original `SlickGrid`? Fear not and directly use the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/slickgrid-react/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/slickgrid-react/wiki/Grid-&-DataView-Events)
 
-### 12. Having some issues?
+### 11. Having some issues?
 After reading all this HOW TO, what if you have an issue with the grid? 
 Please start by searching any related [issues](/ghiscoding/slickgrid-react/issues). If you can't find anything in the issues log and you made sure to also look through the multiple [wiki](/ghiscoding/slickgrid-react/wiki) pages as well, then go ahead and fill in a [new issue](/ghiscoding/slickgrid-react/issues/new) and we'll try to help.
 
