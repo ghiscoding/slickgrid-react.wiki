@@ -29,7 +29,7 @@ Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simp
 
 **Note:** If you are also using `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` in the `styles: []` section.
 
-```json
+```ts
 import 'font-awesome/css/font-awesome.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap';
