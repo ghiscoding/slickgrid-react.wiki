@@ -186,7 +186,7 @@ The best way to get started is to clone the [Slickgrid-React-Demos](https://gith
 - [Bootstrap 5 demo](https://ghiscoding.github.io/slickgrid-react) / [examples repo](https://github.com/ghiscoding/slickgrid-react-demos) (with `I18N` Service)
 
 ##### All Live Demo Examples have links to the actual code
-![image](https://user-images.githubusercontent.com/643976/206368917-71694649-2ad7-433a-9bac-da4d7425b81c.png)
+Like to see the code to a particular Example? Just click on the "see code" that is available in every live examples.
 
 ### 9. Add Optional Feature like Excel Export
 Starting with version 3.0.0, the Excel Export is now an optional package and if you want to use it then you'll need to install it via npm from the monorepo library with `npm install @slickgrid-universal/excel-export`. Refer to the [Excel Export - Wiki](https://github.com/ghiscoding/slickgrid-react/wiki/Export-to-Excel) for more info.
