@@ -25,7 +25,7 @@ import React from 'react';
 Load the default Bootstrap theme style and/or customize it to your taste (customization requires SASS)
 
 #### CSS
-Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simply add it to your `.angular-cli.json` file and be done with it).
+Default compiled `css`.
 
 **Note:** If you are also using `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` in the `styles: []` section.
 
