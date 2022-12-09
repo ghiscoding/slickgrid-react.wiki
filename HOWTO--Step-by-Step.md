@@ -157,7 +157,7 @@ export default class Example1 extends React.Component<Props, State> {
 
 render() {
     return !this.state.gridOptions ? '' : (
-      <ReactSlickgrid gridId="grid1"
+      <SlickgridReact gridId="grid1"
           columnDefinitions={this.state.columnDefinitions1}
           gridOptions={this.state.gridOptions1!}
           dataset={this.state.dataset1} 
