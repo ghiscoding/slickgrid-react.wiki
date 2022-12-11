@@ -5,9 +5,8 @@ One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/Slic
 Follow the [HOWTO - Step by Step](https://github.com/slickgrid-stellar/slickgrid-react/wiki/HOWTO--Step-by-Step)
 
 ### Bootstrap support
-`Angular-Slickgrid` works with `Bootstrap 4` and event the last `Bootstrap 5`
-- [Bootstrap 4 demo](https://slickgrid-stellar.github.io/slickgrid-react-bs4-demo) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-bs4-demo/tree/master/src/examples/slickgrid)
-- [Bootstrap 5 demo](https://slickgrid-stellar.github.io/slickgrid-react) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-demos/tree/master/webpack-bs5-demo)
+`Slickgrid-React` works with `Bootstrap 4` and event the last `Bootstrap 5`
+- [Bootstrap 5 demo](https://slickgrid-stellar.github.io/slickgrid-react) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-demos/tree/main/bootstrap5-i18n-demo)
 
 ### SlickGrid Source
 We will be using [6pac SlickGrid fork](https://github.com/6pac/SlickGrid/) (the most active fork since the original @mleibman fork was closed some time ago by his author personal reasons).

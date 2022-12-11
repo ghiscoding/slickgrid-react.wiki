@@ -61,8 +61,7 @@ For example, if we take the following 3 SASS variables (`$slick-header-menu-disp
 
 ### Bootstrap support
 The creation of `slickgrid-react` works with `Bootstrap 4` and event the last `Bootstrap 5` version.
-- [Bootstrap 4 demo](https://slickgrid-stellar.github.io/slickgrid-react-bs4-demo) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-bs4-demo/tree/master/src/examples/slickgrid)
-- [Bootstrap 5 demo](https://slickgrid-stellar.github.io/slickgrid-react) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-demos/tree/master/webpack-bs5-demo)
+- [Bootstrap 5 demo](https://slickgrid-stellar.github.io/slickgrid-react) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-demos/tree/main/bootstrap5-i18n-demo)
 
 ### Other UI frameworks
 Note that Bootstrap is totally optional, you could use any other UI framework, also 2 new themes were added in version `2.18.x`, first is a Material Design Theme and also a Salesforce Theme.
