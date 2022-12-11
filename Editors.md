@@ -3,7 +3,7 @@
    * [Demo with Float Editor & Dollar Formatter](#demo-with-float-editor-and-dollar-currency-formatter)
    * [Editor `outputType` and `saveOutputType`](#editor-output-type--save-output-type)
    * [Custom Editor](#custom-inline-editor)
-   * [Custom Editor from an Aurelia Custom Element](#custom-editor-with-aurelia-custom-element)
+   * [Custom Editor from an React Custom Element](#custom-editor-with-react-custom-element)
 * [Perform an Action after Inline Edit](#perform-an-action-after-inline-edit)
 * [How to prevent Editor from going to the next bottom cell](#how-to-prevent-editor-from-going-to-the-next-bottom-cell)
 * [onClick Action Editor (icon click)](#onclick-action-editor-icon-click)
@@ -31,7 +31,7 @@ Editors won't work without the flag `enableCellNavigation: true` set in your Gri
 ##### with plain javascript/jQuery
 [Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example3) / [Demo ViewModel](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
 
-##### with Aurelia Custom Components
+##### with React Custom Components
 [Demo](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid) / [Demo ViewModel](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example26.tsx)
 
 
@@ -108,7 +108,7 @@ You could also, perform an action after the item changed event with `onCellChang
 ## Custom Inline Editor
 To create a Custom Editor, you need to create a `class` that will extend the [`Editors` interface](/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/models/editor.interface.ts) and then use it in your grid with `editor: { model: myCustomEditor }` and that should be it.
 
-**To use dependency injection with an `Editor` make sure your aurelia dependencies are before the `args` constructor parameter. `args` must be the last parameter in your constructor because we wrap all `Editors` in Aurelia's `Factory` resolver so DI can work with slickgrid `Editors`**
+**To use dependency injection with an `Editor` make sure your react dependencies are before the `args` constructor parameter. `args` must be the last parameter in your constructor because we wrap all `Editors` in React's `Factory` resolver so DI can work with slickgrid `Editors`**
 
 Once you are done with the class, just reference it's class name as the `editor`, for example:
 
@@ -145,14 +145,14 @@ const columnDefinitions = [
 ];
 ```
 
-## Custom Editor with Aurelia Custom Element
-I added a new [Example 26](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example26) which have both Custom Editors & Filters which uses Aurelia Custom Elements. The 2nd column "Assignee" is the column that uses both (it's a simple select dropdown created as an Aurelia Custom Elements [here](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Editor-select.ts)) and you need to create a Custom Editor like [here](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/custom-aureliaViewModelEditor.ts) and use that Custom Editor in your column definition like [here](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example26.tsx#L125).
+## Custom Editor with React Custom Element
+I added a new [Example 26](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example26) which have both Custom Editors & Filters which uses React Custom Elements. The 2nd column "Assignee" is the column that uses both (it's a simple select dropdown created as an React Custom Elements [here](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Editor-select.ts)) and you need to create a Custom Editor like [here](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/custom-reactViewModelEditor.ts) and use that Custom Editor in your column definition like [here](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example26.tsx#L125).
 
-Personally I don't find this very straightforward and I don't recommend using Aurelia Custom Elements for Editors/Filters as it adds a lot of boilerplate (compare to 1 step with a jQuery Custom Editor) but if you really wish to go that route, it's now possible following the steps shown below. 
+Personally I don't find this very straightforward and I don't recommend using React Custom Elements for Editors/Filters as it adds a lot of boilerplate (compare to 1 step with a jQuery Custom Editor) but if you really wish to go that route, it's now possible following the steps shown below. 
 
-The steps to use an Aurelia Custom Elements as a Custom Editor are the following:
-1. Create a Custom Editor that will handle the creation or compilation of the Aurelia Custom Element into a SlickGrid Editors. For that you can take a look at this [Custom Editor](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/custom-aureliaViewModelEditor.ts)
-2. Define your Aurelia Custom Element, for example take a look at this simple [Select Custom Element](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Editor-select.ts)
+The steps to use an React Custom Elements as a Custom Editor are the following:
+1. Create a Custom Editor that will handle the creation or compilation of the React Custom Element into a SlickGrid Editors. For that you can take a look at this [Custom Editor](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/custom-reactViewModelEditor.ts)
+2. Define your React Custom Element, for example take a look at this simple [Select Custom Element](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Editor-select.ts)
 3. Use the Custom Editor inside your Column Definitions, for that you can see previous paragraph [here](https://github.com#use-it-in-your-column-definition)
 
 ## How to prevent Editor from going to the next bottom cell?

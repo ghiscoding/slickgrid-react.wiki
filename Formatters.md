@@ -4,7 +4,7 @@
 - [Using Multiple Formatters](#using-multiple-formatters)
 - [Custom Formatter](#custom-formatter)
 - [Common Formatter Options](#common-formatter-options)
-- [Using Aurelia Component with AsyncPostRenderer](#postrender-formatter)
+- [Using React Component with AsyncPostRenderer](#postrender-formatter)
   - they are **slower** in nature, you should always focus on using Custom Formatters instead
 - [UI Sample](#ui-sample)
 

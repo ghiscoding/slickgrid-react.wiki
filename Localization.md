@@ -2,13 +2,13 @@
 [Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example12) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
 
 ### i18n General Documentation
-For more information about `i18n`, you can read this [article](http://blog.aurelia.io/2016/08/22/aurelia-i18n-update-and-cli-tutorial/) and the official Aurelia [documentation](http://aurelia.io/docs/plugins/i18n/)
+For more information about `i18n`, you can read this [article](http://blog.react.io/2016/08/22/react-i18n-update-and-cli-tutorial/) and the official React [documentation](http://react.io/docs/plugins/i18n/)
 
 ### Installation
-Install the `aurelia-i18n` library with a backend loader, typically `i18next-xhr-backend`
+Install the `react-i18n` library with a backend loader, typically `i18next-xhr-backend`
 ##### Install NPM package
 ```tsx
-npm install aurelia-i18n i18next-xhr-backend
+npm install react-i18n i18next-xhr-backend
 ```
 
 ##### Main.ts
@@ -136,7 +136,7 @@ const gridOptions = {
 The final step is of course the actual translations. There's multiple ways to copy them to your `assets` folder. See below for a few ways:
 1. Manually copy the translation keys/values
 2. Manually copy the JSON files to your `assets` folder
-2. For Aurelia-CLI, you can modify `aurelia.json` file to copy the JSON files to your `assets` folder via a copy scripts.
+2. For React-CLI, you can modify `react.json` file to copy the JSON files to your `assets` folder via a copy scripts.
    - You can implement something like the [following](https://stackoverflow.com/a/43733694/1212166) (I did not test this one, please report back if this is not accurate)
 ```json
 "copyFiles": {

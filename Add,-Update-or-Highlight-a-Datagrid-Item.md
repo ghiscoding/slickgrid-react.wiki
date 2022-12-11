@@ -201,8 +201,8 @@ const GridServiceUpdateOptionDefaults: GridServiceUpdateOption = {
 ```
 
 ## Highlight a row item
-Highlighting a row is customizable with SASS, you can change the highlighted color and/or animation by changing the [SASS variables](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/styles/_variables.scss) `$row-highlight-background-color` and/or `$row-highlight-fade-animation`
-Take a look at all the available [SASS variables](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/styles/_variables.scss).
+Highlighting a row is customizable with SASS, you can change the highlighted color and/or animation by changing the [SASS variables](https://github.com/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss) `$row-highlight-background-color` and/or `$row-highlight-fade-animation`
+Take a look at all the available [SASS variables](https://github.com/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss).
 
 ##### Component
 ```tsx

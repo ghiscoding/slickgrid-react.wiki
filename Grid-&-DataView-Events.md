@@ -16,7 +16,7 @@ export class GridExample extends React.Component<Props, State> {
   reactGridReady(reactGrid: SlickgridReactInstance) {
     this.reactGrid = reactGrid;
 
-    // the Aurelia Grid Instance exposes both Slick Grid & DataView objects
+    // the React Grid Instance exposes both Slick Grid & DataView objects
     this.gridObj = reactGrid.slickGrid;
     this.dataViewObj = reactGrid.dataView;
 
@@ -69,7 +69,7 @@ Once the `Grid` and `DataView` are ready (via `changed` bindable events), you ca
 
 ##### Component
 ```tsx
-import { inject, bindable } from 'aurelia-framework';
+import { inject, bindable } from 'react-framework';
 import { Editors, Formatters, GridExtraUtils } from 'slickgrid-react';
 
 export class GridEditorComponent extends React.Component<Props, State> {

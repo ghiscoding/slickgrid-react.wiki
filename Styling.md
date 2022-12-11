@@ -10,7 +10,7 @@ Load the default Bootstrap theme style or scroll down for SASS customization.
 #### CSS
 Default compiled `css` (if you use the plain Bootstrap Theme CSS, you could simply add it to your `index.html` file and be done with it).
 
-##### Aurelia-CLI
+##### React-CLI
 ```html
 <link rel="stylesheet" type="text/css" href="scripts/css/font-awesome.min.css">
 <link rel="stylesheet" type="text/css" href="../node_modules/flatpickr/dist/flatpickr.min.css">
@@ -29,7 +29,7 @@ import '@slickgrid-universal/common/dist/styles/css/slickgrid-theme-bootstrap.cs
 ```
 
 #### SASS (scss)
-You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/styles/_variables.scss) (without the `!default` flag) variable from the file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
+You could also compile the SASS files with your own customization, for that simply take any of the [_variables.scss](https://github.com/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss) (without the `!default` flag) variable from the file and make sure to import the Bootstrap Theme afterward. For example, you could modify your `style.scss` with the following changes:
 
 ```scss
 /* for example, let's change the mouse hover color */

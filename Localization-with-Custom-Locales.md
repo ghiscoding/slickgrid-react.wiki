@@ -1,7 +1,7 @@
 ###### Requires version `2.13.0+`
 
 ## Description
-Most of example that you will find across this library were made with `I18N` (dynamic translation) support. However a few users of the lib only use 1 locale (English or any other locale). Since not all users requires multiple translations, as of version `2.13.0`, it is now possible to use `slickgrid-react` without `I18N`. What is the difference with/without `I18N`? Not much, the only difference is that `I18N` is now an optional dependency (thanks to Aurelia [Optional Dependency](https://aurelia.io/docs/fundamentals/cheat-sheet#dependency-injection), via `Optional.of(I18N)`), so if you don't provide `I18N`, it will simply try to use Custom Locales, you can provide your own locales (see instruction below), or if none are provided it will use English locales by default.
+Most of example that you will find across this library were made with `I18N` (dynamic translation) support. However a few users of the lib only use 1 locale (English or any other locale). Since not all users requires multiple translations, as of version `2.13.0`, it is now possible to use `slickgrid-react` without `I18N`. What is the difference with/without `I18N`? Not much, the only difference is that `I18N` is now an optional dependency (thanks to React [Optional Dependency](https://react.io/docs/fundamentals/cheat-sheet#dependency-injection), via `Optional.of(I18N)`), so if you don't provide `I18N`, it will simply try to use Custom Locales, you can provide your own locales (see instruction below), or if none are provided it will use English locales by default.
 ## Code Sample
 [Demo Component](/slickgrid-react-demos/blob/master/webpack-bs4-demo-with-locales)
 

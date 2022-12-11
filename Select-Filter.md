@@ -313,7 +313,7 @@ const columnDefinitions = [
 ```
 
 #### CLI
-- modify your `aurelia.json` file and import the necessary files, please review the [HOWTO - CLI](/slickgrid-stellar/slickgrid-react/wiki/HOWTO--Step-by-Step#2-for-aurelia-cli-modify-the-aureliajson-file) for more info
+- modify your `react.json` file and import the necessary files, please review the [HOWTO - CLI](/slickgrid-stellar/slickgrid-react/wiki/HOWTO--Step-by-Step#2-for-react-cli-modify-the-reactjson-file) for more info
 - modify your `index.html` file and include the proper styling for the custom version of `multiple-select`
 ```html
 <link rel="stylesheet" type="text/css" href="../node_modules/slickgrid-react/dist/lib/multiple-select/multiple-select.css">

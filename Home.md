@@ -1,5 +1,5 @@
 # slickgrid-react
-One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/SlickGrid) which was originally developed by @mleibman is now available to Aurelia. I have tried and used a few datagrids and SlickGrid beats most of them in terms of functionalities and performance (it can easily deal with even a million row).
+One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/SlickGrid) which was originally developed by @mleibman is now available to React. I have tried and used a few datagrids and SlickGrid beats most of them in terms of functionalities and performance (it can easily deal with even a million row).
 
 ### Installation 
 Follow the [HOWTO - Step by Step](https://github.com/slickgrid-stellar/slickgrid-react/wiki/HOWTO--Step-by-Step)
@@ -13,7 +13,7 @@ Follow the [HOWTO - Step by Step](https://github.com/slickgrid-stellar/slickgrid
 We will be using [6pac SlickGrid fork](https://github.com/6pac/SlickGrid/) (the most active fork since the original @mleibman fork was closed some time ago by his author personal reasons).
 
 ### Goal
-The goal is of course to be able to run SlickGrid within Aurelia but also to incorporate as much as possible the entire list of functionalities (and more) that SlickGrid offers (you can see a vast list of samples on the [6pac SlickGrid examples](https://github.com/6pac/SlickGrid/wiki/Examples) website).
+The goal is of course to be able to run SlickGrid within React but also to incorporate as much as possible the entire list of functionalities (and more) that SlickGrid offers (you can see a vast list of samples on the [6pac SlickGrid examples](https://github.com/6pac/SlickGrid/wiki/Examples) website).
 
 ### Demo page
 [Demo page](https://slickgrid-stellar.github.io/slickgrid-react) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
@@ -28,7 +28,7 @@ The Wiki is where all the documentation and instructions will go, so please cons
 You can see some screenshots below and the instructions down below.
 
 This is a work in progress, but so far here are some of the features that `slickgrid-react` brings (on top of Slickgrid itself):
-- Easier use of SlickGrid within `Aurelia` as it is just a component (simply pass a column definitions and a dataset and you're good to go)
+- Easier use of SlickGrid within `React` as it is just a component (simply pass a column definitions and a dataset and you're good to go)
 - Bootstrap Theme with SASS variables for extra customization (if you create a theme, then please make a PR)
 - Auto-resize (boolean flag), will resize the datagrid viewport with available space, that includes when browser resize (basically takes available space from it's parent container)
 - Inline Editors (number, float, text, longText, date, ... you can also create your own custom ones)
@@ -50,7 +50,7 @@ This is a work in progress, but so far here are some of the features that `slick
   - Optimized DataView which brings a lot of functionalities (sort, grouping, and more)
     - even server side data is saved back into a SlickGrid DataView to use these functionalities (e.g grouping)
   - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Grid-&-DataView-Events)
-- Localization support with [Aurelia i18n](http://aurelia.io/docs/plugins/i18n), please read the [Wiki - Localization](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Localization)
+- Localization support with [React i18n](http://react.io/docs/plugins/i18n), please read the [Wiki - Localization](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Localization)
 - Export to CSV
 - Reload a grid with certain preset, that is Filters/Orders/Pagination (for more info, see [Grid State & Preset](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Grid-State-&-Preset))
 - Grouping

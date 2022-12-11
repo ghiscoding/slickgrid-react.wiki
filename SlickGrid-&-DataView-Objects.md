@@ -26,7 +26,7 @@ export class MyApp extends React.Component<Props, State> {
   reactGridReady(reactGrid: SlickgridReactInstance) {
     this.reactGrid = reactGrid;
 
-    // the Aurelia Grid Instance exposes both Slick Grid & DataView objects
+    // the React Grid Instance exposes both Slick Grid & DataView objects
     this.gridObj = reactGrid.slickGrid;
     this.dataViewObj = reactGrid.dataView;
   }
