@@ -1,0 +1,265 @@
+### Index
+- [Built-in Formatter](#list-of-provided-formatters)
+- [Extra Params/Arguments](#extra-argumentsparams)
+- [Using Multiple Formatters](#using-multiple-formatters)
+- [Custom Formatter](#custom-formatter)
+- [Common Formatter Options](#common-formatter-options)
+- [Using Aurelia Component with AsyncPostRenderer](#postrender-formatter)
+  - they are **slower** in nature, you should always focus on using Custom Formatters instead
+- [UI Sample](#ui-sample)
+
+### Demo
+[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example2) / [Demo ViewModel](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example2.tsx)
+
+### Definition
+`Formatters` are functions that can be used to change and format certain column(s) in the grid. Please note that it does not alter the input data, it simply changes the styling by formatting the data differently to the screen (what the user visually see).
+
+A good example of a `Formatter` could be a column name `isActive` which is a `boolean` field with input data as `True` or `False`. User would prefer to simply see a checkbox as a visual indication representing the `True` flag, for this behavior you can use `Formatters.checkmark` which will use [Font-Awesome](http://fontawesome.io/icons/) icon of `fa-check` when `True` or an empty string when `False`.
+
+For a [UI sample](#ui-sample), scroll down below.
+
+### Provided Formatters
+`slickgrid-react` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](/slickgrid-stellar/slickgrid-react/tree/master/src/slickgrid-react/formatters).
+
+#### List of provided `Formatters`
+- `arrayObjectToCsv`: Takes an array of complex objects converts it to a comma delimited string.
+- `arrayToCsv` : takes an array of text and returns it as CSV string
+- `bold`: show value in bold font weight
+- `center`: Center a text value horizontally
+- `checkbox` : a simple HTML checkbox (it's preferable to use `checkmark` for a better UI)
+- `checkmark` : uses Font-Awesome [(fa-check)](http://fontawesome.io/icon/check/)
+- `checkmarkMaterial` use Material Design to display a checkmark icon
+- `collection`: Looks up values from the columnDefinition.params.collection property and displays the label in CSV or string format
+- `complexObject`: takes a complex object (with a `field` that has a `.` notation) and pull correct value
+  - e.g.: `field: 'user.firstName', formatter: Formatters.complexObject`, will display the user's first name
+- `dateEuro`: Takes a Date object and displays it as an Euro Date format (DD/MM/YYYY)
+- `dateTimeEuro`: Takes a Date object and displays it as an Euro Date+Time format (DD/MM/YYYY HH:mm:ss)
+- `dateTimeShortEuro`: Takes a Date object and displays it as an Euro Date+Time (without seconds) format (DD/MM/YYYY HH:mm)
+- `dateTimeEuroAmPm`: Takes a Date object and displays it as an Euro Date+Time+(am/pm) format (DD/MM/YYYY hh:mm:ss a) 
+- `dateIso` : Takes a Date object and displays it as an ISO Date format (YYYY-MM-DD)
+- `dateTimeIso` : Takes a Date object and displays it as an ISO Date+Time format (YYYY-MM-DD HH:mm:ss)
+- `dateTimeIsoAmPm` : Takes a Date object and displays it as an ISO Date+Time+(am/pm) format (YYYY-MM-DD h:mm:ss a)
+- `dateTimeShortIso`: Takes a Date object and displays it as an ISO Date+Time (without seconds) format (YYYY-MM-DD HH:mm)
+- `dateUs` : Takes a Date object and displays it as an US Date format (MM/DD/YYYY)
+- `dateTimeUs` : Takes a Date object and displays it as an US Date+Time format (MM/DD/YYYY HH:mm:ss)
+- `dateTimeShortUs`: Takes a Date object and displays it as an US Date+Time (without seconds) format (MM/DD/YYYY HH:mm:ss)
+- `dateTimeUsAmPm` : Takes a Date object and displays it as an US Date+Time+(am/pm) format (MM/DD/YYYY hh:mm:ss a)
+- `decimal`: Display the value as x decimals formatted, defaults to 2 decimals. You can pass "minDecimal" and/or "maxDecimal" to the "params" property.
+- `deleteIcon`: add an delete icon using Font Awesome (`fa-trash`), you can change the color via the CSS class `delete-icon`.
+- `dollar`: Display the value as 2 decimals formatted with dollar sign '$' at the end of of the value.
+- `dollarColored`: Display the value as 2 decimals formatted with dollar sign '$' at the end of of the value, change color of text to red/green on negative/positive value
+- `dollarColoredBoldFormatter`: Display the value as 2 decimals formatted with dollar sign '$' at the end of of the value, change color of text to red/green on negative/positive value, show it in bold font weight as well
+- `editIcon`: add an edit icon using Font Awesome (`fa-pencil`), you can change the color via the CSS class `edit-icon`.
+- `fakeHyperlink`: takes any text value and display it as a fake a hyperlink
+- `hyperlink`: takes a URL cell value and wraps it into a clickable hyperlink `<a href="value">value</a>`
+   - the cell value **must contain** (`ftp://abc`, `http://abc` or `https://abc`), if it doesn't then use `fakeHyperlink`
+- `hyperlinkUriPrefix`: format a URI prefix into an hyperlink
+- `lowercase`: to lowercase the cell value text
+- `mask`: to change the string output using a mask, use `params` to pass a `mask` property
+   - example: `{ field: 'phone', formatter: Formatters.mask, params: { mask: '(000) 000-0000' }}`
+- `multiple`: pipe multiple formatters (executed in sequence), use `params` to pass the list of formatters.
+   - example: `{ field: 'title', formatter: Formatters.multiple, params: { formatters: [ Formatters.lowercase, Formatters.uppercase ] }`
+- `percent`: Takes a cell value number (between 0.0-1.0) and displays a red (<50) or green (>=50) bar
+- `percentComplete` : takes a percentage value (0-100%), displays a bar following this logic:
+   - `red`: < 30%, `grey`: < 70%, `green`: >= 70%
+- `percentCompleteBar` : same as `percentComplete` but uses [Bootstrap - Progress Bar with label](https://getbootstrap.com/docs/3.3/components/#progress-label).
+- `percentCompleteBarWithText`: Takes a cell value number (between 0-100) and displays SlickGrid custom "percent-complete-bar" with Text a red (<30), silver (>30 & <70) or green (>=70) bar
+- `percentSymbol`: Takes a cell value number (between 0-100) and add the "%" after the number
+- `progressBar`: Takes a cell value number (between 0-100) and displays Bootstrap "progress-bar" a red (<30), silver (>30 & <70) or green (>=70) bar
+- `translate`: Takes a cell value and translates it (i18n). Requires an instance of the Translate Service:: `i18n: this.translate
+- `translateBoolean`: Takes a boolean value, cast it to upperCase string and finally translates it (i18n).
+- `tree`: Formatter that must be used when the column is a Tree Data column
+- `uppercase`: Takes a value and displays it all uppercase
+- `yesNo` : Takes a boolean value and display a string 'Yes' or 'No'
+
+**Note:** The list might not always be up to date, you can refer to the [Formatters export](/slickgrid-stellar/slickgrid-react/tree/master/src/slickgrid-react/formatters/index.ts) to know exactly which ones are available.
+
+#### Usage
+To use any of them, you need to import `Formatters` from `slickgrid-react` and add a `formatter: ...` in your column definitions as shown below:
+```tsx
+import { Formatters } from 'slickgrid-react';
+
+interface Props {}
+interface State {
+  columnDefinitions: Column[];
+  gridOptions: GridOption;
+  dataset: any[];
+}
+export class Example extends React.Component<Props, State> {
+  constructor(public readonly props: Props) {
+    super(props);
+    // define the grid options & columns and then create the grid itself
+    this.defineGrid();
+  }
+
+  defineGrid() {
+    const columnDefinitions = [
+      { id: 'title', name: 'Title', field: 'title' },
+      { id: 'duration', name: 'Duration (days)', field: 'duration' },
+      { id: '%', name: '% Complete', field: 'percentComplete', formatter: Formatters.percentComplete },
+      { id: 'start', name: 'Start', field: 'start', formatter: Formatters.dateIso },
+      { id: 'finish', name: 'Finish', field: 'finish', formatter: Formatters.dateIso },
+      { id: 'effort-driven', name: 'Effort Driven', field: 'effortDriven', formatter: Formatters.checkmark }
+    ];
+  }
+}
+```
+
+### Extra Arguments/Params
+What if you want to pass extra arguments that you want to use within the Formatter? You can use `params` for that. For example, let say you have a custom formatter to build a select list (dropdown), you could do it this way:
+```tsx
+let optionList = ['True', 'False'];
+
+const columnDefinitions = [
+      { id: 'title', field: 'title',
+        headerTranslate: 'TITLE',
+        formatter: myCustomSelectFormatter,
+        params: { options: optionList }
+      },
+```
+
+## Using Multiple Formatters
+SlickGrid only has 1 `formatter` property but if you want to use more than 1 Formatter then you'll want to use the `Formatters.multiple` and pass every Formatters inside your column definition `params: { formatters: [] }` as shown below.
+
+**Note:** please note that combining multiple Formatters has the side effect of cascading the formatted `value` output to the next Formatter. So for example if you use the `complexObject` and `dollar` Formatters, you want to make sure to define them in the correct order in your `formatters: []` array as shown below.
+- what if you want to avoid overwriting the `value` with a Custom Formatter? 
+   - in this case you can have your Formatter return a [FormatterResultObject](#formatterresultobject), see below.
+
+```tsx
+// Data Example:: 
+// data = [{ shipping: { cost: 123.22, address: { zip: 123456 } } }];
+
+const columnDefinitions = [
+  { 
+    id: 'shippingCost', field: 'shipping.cost', name: 'Shipping Cost',
+    formatter: Formatters.multiple,
+    params: {
+      // list of Formatters (the order is very important)
+      formatters: [Formatters.complexObject, Formatters.dollar],
+    }
+  },
+];
+```
+
+## Custom Formatter
+You could also create your own custom `Formatter` by simply following the structure shown below.
+
+### TypeScript function signature
+```tsx
+export type Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any, grid?: any) => string | FormatterResultObject;
+```
+
+### FormatterResultObject
+The most common return result of a Formatter is a `string` but you could also use the `FormatterResultObject` which is an object with the interface signature shown below. The main difference is that it will allow to add CSS classes directly to the cell container instead of having to create an extra `<div>` container and since that is the main cell container, you can add multiple Formatters to add/remove multiple CSS classes on that same container.
+
+```tsx
+export interface FormatterResultObject {
+  addClasses?: string;
+  removeClasses?: string;
+  text: string;
+  toolTip?: string;
+}
+```
+
+### Example of a Custom Formatter with string output
+For example, we will use `Font-Awesome` with a `boolean` as input data, and display a (fire) icon when `True` or a (snowflake) when `False`. This custom formatter is actually display in the [UI sample](#ui-sample) shown below.
+```tsx
+// create a custom Formatter with the Formatter type
+const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any) =>
+  value ? `<i class="fa fa-fire" aria-hidden="true"></i>` : '<i class="fa fa-snowflake-o" aria-hidden="true"></i>';
+```
+
+#### or with `FormatterResultObject` instead of a string
+Using this object return type will provide the user the same look and feel, it will actually be quite different. The major difference is that all of the options (`addClasses`, `tooltip`, ...) will be added the CSS container of the cell instead of the content of that container. For example a typically cell looks like the following `<div class="slick-cell l4 r4">Task 4</div>` and if use `addClasses: 'red'`, it will end up being `<div class="slick-cell l4 r4 red">Task 4</div>` while if we use a string output of let say `<span class="red">${value></span>`, then our final result of the cell will be `<div class="slick-cell l4 r4"><span class="red">Task 4</span></div>`. This can be useful if you plan to use multiple Formatters and don't want to lose or overwrite the previous Formatter result (we do that in our project).
+```tsx
+// create a custom Formatter and returning a string and/or an object of type FormatterResultObject
+const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any, grid?: any) =>
+  value ? { addClasses: 'fa fa-fire', text: '', tooltip: 'burning fire' } : '<i class="fa fa-snowflake-o" aria-hidden="true"></i>';
+```
+
+### More Complex Example
+If you need to add more complex logic to a `Formatter`, you can take a look at the [percentCompleteBar](/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
+
+## Common Formatter Options
+You can set some defined common Formatter Options in your Grid Options through the `formatterOptions` in the Grid Options (locally or globally) as seen below, and/or independently through the column definition `params` (the option names are the same in both locations)
+
+```tsx
+loadGrid() {
+  const columnDefinitions = [ 
+    // through the column definition "params"
+    { id: 'price', field: 'price', params: { thousandSeparator: ',' } },
+  ];
+
+  // or through grid options to make it global
+  const gridOptions = {
+    autoResize: {
+      containerId: 'demo-container',
+      sidePadding: 15
+    },
+    enableAutoResize: true,
+
+    // you customize the date separator through "formatterOptions"
+    formatterOptions: {
+      // What separator to use to display a Date, for example using "." it could be "2002.01.01"
+      dateSeparator: '/', // can be any of '/' | '-' | '.' | ' ' | ''
+
+      // Defaults to dot ".", separator to use as the decimal separator, example $123.55 or $123,55
+      decimalSeparator: ',', // can be any of '.' | ','
+
+      // Defaults to false, option to display negative numbers wrapped in parentheses, example: -$12.50 becomes ($12.50)
+      displayNegativeNumberWithParentheses: true,
+
+      // Defaults to undefined, minimum number of decimals
+      minDecimal: 2,
+
+      // Defaults to undefined, maximum number of decimals
+      maxDecimal: 4,
+
+      // Defaults to undefined, add a prefix when using `Formatters.decimal` (only) which can be used for example to display a currency.
+      // output: € 123.45'
+      numberPrefix: '€ ',
+
+      // Defaults to undefined, add a suffix when using `Formatters.decimal` (only) which can be used for example to display a currency.
+      // output: '123.45 €'
+      numberSuffix: ' €',
+
+      // Defaults to empty string, thousand separator on a number. Example: 12345678 becomes 12,345,678
+      thousandSeparator: '_', // can be any of ',' | '_' | ' ' | ''
+    },
+  }
+}
+```
+
+### PostRender Formatter
+SlickGrid also support Post Render Formatter (asynchronously) via the Column property `asyncPostRender` (you will also need to enable in the grid options via `enableAsyncPostRender`). When would you want to use this? It's useful if your formatter is expected to take a while to render, like showing a graph with Sparklines, and you don't want to delay rendering your grid, the Post Render will happen after all the grid is loaded.
+
+To see it in action, from the 6pac samples, click [here](http://6pac.github.io/SlickGrid/examples/example10-async-post-render.html)
+Code example:
+```tsx
+const renderSparklineFormatter: Formatter = (row: number, cell: number, value: any, columnDef: Column, dataContext: any) => {
+    var vals = [
+      dataContext["n1"],
+      dataContext["n2"],
+      dataContext["n3"],
+      dataContext["n4"],
+      dataContext["n5"]
+    ];
+    $(cellNode).empty().sparkline(vals, {width: "100%"});
+  }
+
+ defineGrid() {
+   const columnDefinitions = [
+      { id: 'title', name: 'Title', field: 'title' },
+      { id: "chart", name: "Chart", sortable: false, width: 60,
+         formatter: waitingFormatter,
+         rerenderOnResize: true,
+         asyncPostRender: renderSparklineFormatter
+      }
+    ];
+ }
+```
+
+A **Better Solution** is to use Custom Formatters **as much as possible** because using an React Components with `asyncPostRender` are **SLOW** (you are warned). They are slow because they require a full cycle, cannot be cached and are rendered **after** each rows are rendered (because of their asynchronous nature), while Custom Formatters are rendered at the same time as the row itself since they are synchronous in nature. 
+
+## UI Sample
+![Default Slickgrid Example](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/screenshots/formatters.png)

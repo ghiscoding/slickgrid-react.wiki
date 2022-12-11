@@ -10,7 +10,7 @@ npm install --save slickgrid-react jquery bootstrap
 _Note: `Bootstrap` and `Font-Awesome` are both optional, you can use any other libs too_
 
 ### 2. Import all necessary dependencies in `main.ts`
-```ts
+```tsx
 import 'font-awesome/css/font-awesome.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap';
@@ -29,7 +29,7 @@ Default compiled `css`.
 
 **Note:** If you are also using `Bootstrap-SASS`, then there is no need to include the `bootstrap.css` in the `styles: []` section.
 
-```ts
+```tsx
 import 'font-awesome/css/font-awesome.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap';
@@ -85,7 +85,7 @@ If you use multiple locale, you will also need to import necessary Flatpickr Loc
 
 ### 6. Create a basic grid
 
-```ts
+```tsx
 interface Props { }
 
 interface State {
@@ -153,16 +153,16 @@ export default class Example1 extends React.Component<Props, State> {
       };
     }
   }
-}
 
-render() {
-    return !this.state.gridOptions ? '' : (
-      <SlickgridReact gridId="grid1"
-          columnDefinitions={this.state.columnDefinitions1}
-          gridOptions={this.state.gridOptions1!}
-          dataset={this.state.dataset1} 
-      />
-    );
+  render() {
+      return !this.state.gridOptions ? '' : (
+        <SlickgridReact gridId="grid1"
+            columnDefinitions={this.state.columnDefinitions1}
+            gridOptions={this.state.gridOptions1!}
+            dataset={this.state.dataset1} 
+        />
+      );
+  }
 }
 ```
 
