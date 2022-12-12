@@ -6,15 +6,15 @@
   - [Filter Options (`FlatpickrOption` interface)](#filter-options-flatpickroption-interface)
   - [Flatpickr Localization](#date-picker---flatpickr-localization)
 - [Compound Operator List (custom list)](#compound-operator-list-custom-list)
-- [Filter Complex Object](/slickgrid-stellar/slickgrid-react/wiki/Input-Filter#how-to-filter-complex-objects)
-- [Update Filters Dynamically](/slickgrid-stellar/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
+- [Filter Complex Object](/ghiscoding/slickgrid-react/wiki/Input-Filter#how-to-filter-complex-objects)
+- [Update Filters Dynamically](/ghiscoding/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
 - [How avoid filtering when only Operator dropdown is changed?](#how-avoid-filtering-when-only-operator-dropdown-is-changed)
 
 ### Description
 Compound filters are a combination of 2 elements (Operator Select + Input Filter) used as a filter on a column. This is very useful to make it obvious to the user that there are Operator available and even more useful with a date picker (`Flatpickr`).
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example4) / [Demo Component](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example4.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example4) / [Demo Component](https://github.com/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example4.tsx)
 
 ### Available Types
 There are multiple types of compound filters available
@@ -25,7 +25,7 @@ There are multiple types of compound filters available
 5. `Filters.compoundSlider` adds an Operator combine to a Slider Filter.
 
 ### SASS Styling
-You can change the `$flatpickr-bgcolor` and any of the `$compound-filter-X` SASS [variables](https://github.com/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss#L660) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Styling)
+You can change the `$flatpickr-bgcolor` and any of the `$compound-filter-X` SASS [variables](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss#L660) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](https://github.com/ghiscoding/slickgrid-react/wiki/Styling)
 
 ### How to use CompoundInput Filter
 Simply set the flag `filterable` to True and use the filter type `Filters.compoundInput`. Here is an example with a full column definition:
@@ -132,7 +132,7 @@ const gridOptions = {
 ```
 
 #### Filter Options (`FlatpickrOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
 
 ```tsx
 filter: {

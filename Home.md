@@ -2,11 +2,11 @@
 One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/SlickGrid) which was originally developed by @mleibman is now available to React. I have tried and used a few datagrids and SlickGrid beats most of them in terms of functionalities and performance (it can easily deal with even a million row).
 
 ### Installation 
-Follow the [HOWTO - Step by Step](https://github.com/slickgrid-stellar/slickgrid-react/wiki/HOWTO--Step-by-Step)
+Follow the [HOWTO - Step by Step](https://github.com/ghiscoding/slickgrid-react/wiki/HOWTO--Step-by-Step)
 
 ### Bootstrap support
 `Slickgrid-React` works with `Bootstrap 4` and event the last `Bootstrap 5`
-- [Bootstrap 5 demo](https://slickgrid-stellar.github.io/slickgrid-react) / [examples repo](https://github.com/slickgrid-stellar/slickgrid-react-demos/tree/main/bootstrap5-i18n-demo)
+- [Bootstrap 5 demo](https://ghiscoding.github.io/slickgrid-react) / [examples repo](https://github.com/ghiscoding/slickgrid-react-demos/tree/main/bootstrap5-i18n-demo)
 
 ### SlickGrid Source
 We will be using [6pac SlickGrid fork](https://github.com/6pac/SlickGrid/) (the most active fork since the original @mleibman fork was closed some time ago by his author personal reasons).
@@ -15,13 +15,13 @@ We will be using [6pac SlickGrid fork](https://github.com/6pac/SlickGrid/) (the 
 The goal is of course to be able to run SlickGrid within React but also to incorporate as much as possible the entire list of functionalities (and more) that SlickGrid offers (you can see a vast list of samples on the [6pac SlickGrid examples](https://github.com/6pac/SlickGrid/wiki/Examples) website).
 
 ### Demo page
-[Demo page](https://slickgrid-stellar.github.io/slickgrid-react) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
+[Demo page](https://ghiscoding.github.io/slickgrid-react) includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
 
 ### NPM Package
 [slickgrid-react on NPM](https://www.npmjs.com/package/slickgrid-react)
 
 ## Wiki / Documentation
-The Wiki is where all the documentation and instructions will go, so please consult the [slickgrid-react - Wiki](https://github.com/slickgrid-stellar/slickgrid-react/wiki) before opening any issues. The [Wiki - HOWTO](https://github.com/slickgrid-stellar/slickgrid-react/wiki/HOWTO---Step-by-Step) is a great place to start with. You can also take a look at the [Demo page](https://slickgrid-stellar.github.io/slickgrid-react), it includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
+The Wiki is where all the documentation and instructions will go, so please consult the [slickgrid-react - Wiki](https://github.com/ghiscoding/slickgrid-react/wiki) before opening any issues. The [Wiki - HOWTO](https://github.com/ghiscoding/slickgrid-react/wiki/HOWTO---Step-by-Step) is a great place to start with. You can also take a look at the [Demo page](https://ghiscoding.github.io/slickgrid-react), it includes sample for most of the features and it keeps growing (so you might want to consult it whenever a new version comes out).
 
 ## Main features
 You can see some screenshots below and the instructions down below.
@@ -39,8 +39,8 @@ This is a work in progress, but so far here are some of the features that `slick
 - Support all the SlickGrid [Controls](https://github.com/6pac/SlickGrid/tree/master/controls) and [Plugins](https://github.com/6pac/SlickGrid/tree/master/plugins)
 - Row(s) Selection
 - Server side (backend) Services (filtering, sorting, pagination)
-    - [GraphQL](https://github.com/slickgrid-stellar/slickgrid-react/wiki/GraphQL)
-    - [OData](https://github.com/slickgrid-stellar/slickgrid-react/wiki/OData)
+    - [GraphQL](https://github.com/ghiscoding/slickgrid-react/wiki/GraphQL)
+    - [OData](https://github.com/ghiscoding/slickgrid-react/wiki/OData)
 - Some features of SlickGrid itself which are working out of the gate
   - Sort/Multi-Sort (client/server side)
   - Header Row with Filters (currently support `Input` and `Select` dropdown, multi-select is planned)
@@ -48,14 +48,14 @@ This is a work in progress, but so far here are some of the features that `slick
   - Formatters (this as well includes some defaults and they are customizable)
   - Optimized DataView which brings a lot of functionalities (sort, grouping, and more)
     - even server side data is saved back into a SlickGrid DataView to use these functionalities (e.g grouping)
-  - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Grid-&-DataView-Events)
-- Localization support with [React i18n](http://react.io/docs/plugins/i18n), please read the [Wiki - Localization](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Localization)
+  - All the [SlickGrid Events](https://github.com/6pac/SlickGrid/wiki/Grid-Events) are supported, see the [Wiki](https://github.com/ghiscoding/slickgrid-react/wiki/Grid-&-DataView-Events)
+- Localization support with [React i18n](http://react.io/docs/plugins/i18n), please read the [Wiki - Localization](https://github.com/ghiscoding/slickgrid-react/wiki/Localization)
 - Export to CSV
-- Reload a grid with certain preset, that is Filters/Orders/Pagination (for more info, see [Grid State & Preset](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Grid-State-&-Preset))
+- Reload a grid with certain preset, that is Filters/Orders/Pagination (for more info, see [Grid State & Preset](https://github.com/ghiscoding/slickgrid-react/wiki/Grid-State-&-Preset))
 - Grouping
-- Pinned (aka frozen) Columns/Rows, see the [Wiki](/slickgrid-stellar/slickgrid-react/wiki/Pinned-(aka-Frozen)-Columns-Rows)
+- Pinned (aka frozen) Columns/Rows, see the [Wiki](/ghiscoding/slickgrid-react/wiki/Pinned-(aka-Frozen)-Columns-Rows)
 
 ## Missing features
 What if `slickgrid-react` is missing feature(s) versus the original `SlickGrid`?
 
-Fear not and simply use directly the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/slickgrid-stellar/slickgrid-react/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Grid-&-DataView-Events)
+Fear not and simply use directly the `SlickGrid` and `DataView` objects that are expose from the start through Event Emitters. For more info continue reading on [Wiki - SlickGrid & DataView objects](/ghiscoding/slickgrid-react/wiki/SlickGrid-&-DataView-Objects) and [Wiki - Grid & DataView Events](https://github.com/ghiscoding/slickgrid-react/wiki/Grid-&-DataView-Events)

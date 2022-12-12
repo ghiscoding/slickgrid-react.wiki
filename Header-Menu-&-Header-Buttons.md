@@ -1,10 +1,10 @@
 ### Demo
 
 #### Header Button Plugin
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example7) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example7.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example7) / [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example7.tsx)
 
 #### Header Menu Plugin
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example8) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example8.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example8) / [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example8.tsx)
 
 ## Header Menu
 The `Header Menu` is now part of `slickgrid-react` and is enabled by default via the grid option "enableHeaderMenu" flag.

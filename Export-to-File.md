@@ -16,7 +16,7 @@ You can Export to File in 2 formats (csv/txt), the following formats are current
 **NOTE:** this is an opt-in Service, you must download the necessary Service from `@slickgrid-universal/text-export` and instantiate it in your grid options via `registerExternalResources`, see multiple examples below.
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/localization) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/localization) / [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
 
 ### Installation
 With latest version of slickgrid-react, Excel Export is now an optional package and so you need to install it if you plan on using it
@@ -153,7 +153,7 @@ export class MySample {
 ```
 
 ### Show Loading Process Spinner
-If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the subscribe to the event `onBeforeExportToFile` to start your spinner and then `onAfterExportToFile` to stop the spinner once the process is done. You can see a this [Grouping Example](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example13) demo which has this feature enabled. 
+If you have lots of data, you might want to show a spinner telling the user that something is happening. You can use the subscribe to the event `onBeforeExportToFile` to start your spinner and then `onAfterExportToFile` to stop the spinner once the process is done. You can see a this [Grouping Example](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example13) demo which has this feature enabled. 
 
 ##### Component
 ```tsx
@@ -179,4 +179,4 @@ render() {
 
 ### UI Sample
 The Export to Text File handles all characters quite well, from Latin, to Unicode and even Unicorn emoji, it all works on all browsers (`Chrome`, `Firefox`, even `IE11`, I don't have access to older versions). Here's a demo
-![export-to-file](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/screenshots/export-to-file.png)
+![export-to-file](https://github.com/ghiscoding/slickgrid-react/blob/master/screenshots/export-to-file.png)

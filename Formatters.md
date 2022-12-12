@@ -9,7 +9,7 @@
 - [UI Sample](#ui-sample)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example2) / [Demo ViewModel](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example2.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example2) / [Demo ViewModel](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example2.tsx)
 
 ### Definition
 `Formatters` are functions that can be used to change and format certain column(s) in the grid. Please note that it does not alter the input data, it simply changes the styling by formatting the data differently to the screen (what the user visually see).
@@ -19,7 +19,7 @@ A good example of a `Formatter` could be a column name `isActive` which is a `bo
 For a [UI sample](#ui-sample), scroll down below.
 
 ### Provided Formatters
-`slickgrid-react` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](/slickgrid-stellar/slickgrid-react/tree/master/src/slickgrid-react/formatters).
+`slickgrid-react` ships with a few `Formatters` by default which helps with common fields, you can see the [entire list here](/ghiscoding/slickgrid-react/tree/master/src/slickgrid-react/formatters).
 
 #### List of provided `Formatters`
 - `arrayObjectToCsv`: Takes an array of complex objects converts it to a comma delimited string.
@@ -72,7 +72,7 @@ For a [UI sample](#ui-sample), scroll down below.
 - `uppercase`: Takes a value and displays it all uppercase
 - `yesNo` : Takes a boolean value and display a string 'Yes' or 'No'
 
-**Note:** The list might not always be up to date, you can refer to the [Formatters export](/slickgrid-stellar/slickgrid-react/tree/master/src/slickgrid-react/formatters/index.ts) to know exactly which ones are available.
+**Note:** The list might not always be up to date, you can refer to the [Formatters export](/ghiscoding/slickgrid-react/tree/master/src/slickgrid-react/formatters/index.ts) to know exactly which ones are available.
 
 #### Usage
 To use any of them, you need to import `Formatters` from `slickgrid-react` and add a `formatter: ...` in your column definitions as shown below:
@@ -178,7 +178,7 @@ const myCustomCheckboxFormatter: Formatter = (row: number, cell: number, value: 
 ```
 
 ### More Complex Example
-If you need to add more complex logic to a `Formatter`, you can take a look at the [percentCompleteBar](/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
+If you need to add more complex logic to a `Formatter`, you can take a look at the [percentCompleteBar](/ghiscoding/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/formatters/percentCompleteBarFormatter.ts) `Formatter` for more inspiration.
 
 ## Common Formatter Options
 You can set some defined common Formatter Options in your Grid Options through the `formatterOptions` in the Grid Options (locally or globally) as seen below, and/or independently through the column definition `params` (the option names are the same in both locations)
@@ -262,4 +262,4 @@ const renderSparklineFormatter: Formatter = (row: number, cell: number, value: a
 A **Better Solution** is to use Custom Formatters **as much as possible** because using an React Components with `asyncPostRender` are **SLOW** (you are warned). They are slow because they require a full cycle, cannot be cached and are rendered **after** each rows are rendered (because of their asynchronous nature), while Custom Formatters are rendered at the same time as the row itself since they are synchronous in nature. 
 
 ## UI Sample
-![Default Slickgrid Example](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/screenshots/formatters.png)
+![Default Slickgrid Example](https://github.com/ghiscoding/slickgrid-react/blob/master/screenshots/formatters.png)

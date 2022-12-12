@@ -3,10 +3,10 @@ Just like Excel you can select multiple cell and copy (`Ctrl+C`) and paste to Ex
 
 ### Demo
 #### with Inline Editor
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example3) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example3) / [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
 
 #### with Localization
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example12) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example12) / [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
 
 ### Usage
 All you need to do is enable the Grid Option `enableExcelCopyBuffer: true` and give it a try. From your grid, start selecting multiple cells with the mouse then copy (with `Ctrl+C`) and paste to Excel (with `Ctrl+V`)
@@ -24,7 +24,7 @@ const gridOptions = {
 ```
 
 ### Copy & Paste with Cell Formatter
-What if you have a date in UTC format in your dataset but your grid shows it as a Date ISO format? In that case, you are using a Formatter (e.g. `formatter: Formatters.dateIso`) and you wish to use that formatter. Good news, that is supported with and to make is simpler for the implementation, we will use a flag that already exist which is `exportWithFormatter` and is used by the `Export to File` service (for more info, read [Wiki - Export to File](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Export-to-File)
+What if you have a date in UTC format in your dataset but your grid shows it as a Date ISO format? In that case, you are using a Formatter (e.g. `formatter: Formatters.dateIso`) and you wish to use that formatter. Good news, that is supported with and to make is simpler for the implementation, we will use a flag that already exist which is `exportWithFormatter` and is used by the `Export to File` service (for more info, read [Wiki - Export to File](https://github.com/ghiscoding/slickgrid-react/wiki/Export-to-File)
 
 The `exportWithFormatter` can be used in 2 ways, on each column definition independently or for the entire grid through it's grid option.
 ##### `exportWithFormatter` through each Column Definition

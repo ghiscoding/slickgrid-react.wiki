@@ -5,10 +5,10 @@
   - [Filter Options (`JQueryUiSliderOption` interface)](#filter-options-jqueryuislideroption-interface)
 - [Using a Date Range](#using-a-date-range-filter)
    - [Filter Options (`FlatpickrOption` interface)](#filter-options-flatpickroption-interface)
-- [Update Filters Dynamically](/slickgrid-stellar/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](/ghiscoding/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example23) | [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example23.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example23) | [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example23.tsx)
 
 ### Introduction
 Range filters allows you to search for a value between 2 min/max values, the 2 most common use case would be to filter between 2 numbers or dates, you can do that with the new Slider & Date Range Filters. The range can also be defined as inclusive (`>= 0 and <= 10`) or exclusive (`> 0 and < 10`), the default is exclusive but you can change that, see below for more info.
@@ -97,7 +97,7 @@ export class GridBasicComponent  extends React.Component<Props, State> {
 ```
 
 ##### Filter Options (`JQueryUiSliderOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/jQueryUiSliderOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI Slider library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/jQueryUiSliderOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI Slider library. 
 
 ```tsx
 filter: {
@@ -140,7 +140,7 @@ export class GridBasicComponent  extends React.Component<Props, State> {
 ```
 
 ##### Filter Options (`FlatpickrOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [FlatpickrOption interface](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/flatpickrOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the [Flatpickr](https://flatpickr.js.org/) library. 
 
 ```tsx
 filter: {

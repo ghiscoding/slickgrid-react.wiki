@@ -5,7 +5,7 @@ The `Grid Menu` (also known as the `Hamburger Menu`) is now part of `slickgrid-r
 Technically, it's enable by default and so you don't have anything to do to enjoy it. However if you want to customize the content of the Grid Menu, then continue reading.
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example9) / [Demo ViewModel](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example9.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example9) / [Demo ViewModel](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example9.tsx)
 
 ## Customization
 ### Column Picker

@@ -3,18 +3,18 @@
 - [Changing/Updating Options Dynamically](#changingupdating-options-dynamically)
 - [GraphQL without Pagination](#graphql-without-pagination)
 - [GraphQL Server Definitions](#graphql-server-definitions)
-  - [Pagination](/slickgrid-stellar/slickgrid-react/wiki/GraphQL-Pagination)
-  - [Sorting](/slickgrid-stellar/slickgrid-react/wiki/GraphQL-Sorting)
-  - [Filtering](/slickgrid-stellar/slickgrid-react/wiki/GraphQL-Filtering)
+  - [Pagination](/ghiscoding/slickgrid-react/wiki/GraphQL-Pagination)
+  - [Sorting](/ghiscoding/slickgrid-react/wiki/GraphQL-Sorting)
+  - [Filtering](/ghiscoding/slickgrid-react/wiki/GraphQL-Filtering)
 
 #### Description
 GraphQL Backend Service (for Pagination purposes) to get data from a backend server with the help of GraphQL.
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example6) / [Demo ViewModel](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example6.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example6) / [Demo ViewModel](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example6.tsx)
 
 ### Note
-You can use it when you need to support **Pagination** (though you could disable Pagination if you wish), that is when your dataset is rather large and has typically more than 5k rows, with a GraphQL endpoint. If your dataset is small (less than 5k rows), then you might be better off with [regular grid](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid).
+You can use it when you need to support **Pagination** (though you could disable Pagination if you wish), that is when your dataset is rather large and has typically more than 5k rows, with a GraphQL endpoint. If your dataset is small (less than 5k rows), then you might be better off with [regular grid](https://ghiscoding.github.io/slickgrid-react/#/slickgrid) with the "dataset.bind" property. SlickGrid can easily handle million of rows using a DataView object, but personally when the dataset is known to be large, I usually use a backend service (OData or GraphQL) and when it's small I go with a [regular grid](https://ghiscoding.github.io/slickgrid-react/#/slickgrid).
 
 ## Implementation
 To connect a backend service into `slickgrid-react`, you simply need to modify your `gridOptions` and add a declaration of `backendServiceApi`. See below for the signature and an example further down below.
@@ -84,7 +84,7 @@ export interface GraphqlServiceOption extends BackendServiceOption {
 
 #### Grid Definition & call of `backendServiceApi`
 ##### Notes
-- Pagination is optional and if not defined, it will use what is set in the  [slickgrid-react - Global Options](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/app/modules/slickgrid-react/global-grid-options.ts)
+- Pagination is optional and if not defined, it will use what is set in the  [slickgrid-react - Global Options](https://github.com/ghiscoding/slickgrid-react/blob/master/src/app/modules/slickgrid-react/global-grid-options.ts)
 - `onInit` is optional and is there to initialize the grid with data on first page load (typically the same call as `process`)
   - you could load the grid yourself outside of the `gridOptions` which is why it's optional
 - `filterTypingDebounce` is a timer (in milliseconds) that waits for user input pause before querying the backend server
@@ -277,6 +277,6 @@ If we take for example a GrahQL Query that includes Pagination versus without Pa
 
 ## GraphQL Server Definitions
 For the implementation of all 3 actions (filtering, sorting, pagination) with your GraphQL Server, please refer to the sections below to configure your GraphQL Schema accordingly.
-- [Pagination](/slickgrid-stellar/slickgrid-react/wiki/GraphQL-Pagination)
-- [Sorting](/slickgrid-stellar/slickgrid-react/wiki/GraphQL-Sorting)
-- [Filtering](/slickgrid-stellar/slickgrid-react/wiki/GraphQL-Filtering)
+- [Pagination](/ghiscoding/slickgrid-react/wiki/GraphQL-Pagination)
+- [Sorting](/ghiscoding/slickgrid-react/wiki/GraphQL-Sorting)
+- [Filtering](/ghiscoding/slickgrid-react/wiki/GraphQL-Filtering)

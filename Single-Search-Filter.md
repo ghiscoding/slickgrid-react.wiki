@@ -1,11 +1,11 @@
 #### Index
-- [Update Filters Dynamically](/slickgrid-stellar/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](/ghiscoding/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
 
 ### Description
 Some users might want to have 1 main single search for filtering the grid data instead of using multiple column filters. You can see a demo of that below
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example21) / [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example21.tsx#L162)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example21) / [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example21.tsx#L162)
 
 ### Code Sample
 ##### Component
@@ -72,7 +72,7 @@ export class MyExample extends React.Component<Props, State> {
           <span className="float-end font18">
             see&nbsp;
             <a target="_blank"
-              href="https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example21.tsx">
+              href="https://github.com/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example21.tsx">
               <span className="fa fa-link"></span> code
             </a>
           </span>

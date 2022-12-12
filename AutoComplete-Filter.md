@@ -4,11 +4,11 @@
 - [Filter Options (`AutocompleteOption` interface)](#filter-options-autocompleteoption-interface)
 - [Using Remote API](#using-external-remote-api)
 - [Force User Input](#autocomplete---force-user-input)
-- [Update Filters Dynamically](/slickgrid-stellar/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](/ghiscoding/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
 - [Animated Gif Demo](#animated-gif-demo)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example3) | [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example3) | [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
 
 ### Introduction
 AutoComplete is a functionality that let the user start typing characters and the autocomplete will try to give suggestions according to the characters entered. The collection can be a JSON files (collection of strings or objects) or can also be an external resource like a JSONP query to an external API. For a demo of what that could look like, take a look at the [animated gif demo](#animated-gif-demo) below.
@@ -85,7 +85,7 @@ const columnDefinitions = [
 ```
 
 ### Filter Options (`AutocompleteOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [AutocompleteOption interface](https://github.com/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/autocompleteOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI autocomplete library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [AutocompleteOption interface](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/autocompleteOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the jQueryUI autocomplete library. 
 
 ```tsx
 filter: {

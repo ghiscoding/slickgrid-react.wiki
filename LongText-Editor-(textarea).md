@@ -1,15 +1,15 @@
 ##### index
 - [Editor Options](#editor-options) 
 - [Custom Validator](#custom-validator) 
-- See the [Editors - Wiki](/slickgrid-stellar/slickgrid-react/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
+- See the [Editors - Wiki](/ghiscoding/slickgrid-react/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example3) | [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx) - ("Title" column to be more specific)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example3) | [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx) - ("Title" column to be more specific)
 
 ### Editor Options
 You can change button texts, textarea size (cols, rows) and also change position of the textarea (auto is the default which will try to automatically find best place to position the textarea).
 
-#### [LongTextEditorOption](/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/longTextEditorOption.interface.ts) Interface.
+#### [LongTextEditorOption](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/longTextEditorOption.interface.ts) Interface.
 
 ```tsx
 defineGrid() {

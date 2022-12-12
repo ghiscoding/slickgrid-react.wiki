@@ -24,13 +24,13 @@
   - [Filter Options (`MultipleSelectOption` interface)](#filter-options-multipleselectoption-interface)
   - [Display shorter selected label text](#display-shorter-selected-label-text)
 - [Query against a different field](#query-against-another-field-property)
-- [Update Filters Dynamically](/slickgrid-stellar/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
+- [Update Filters Dynamically](/ghiscoding/slickgrid-react/wiki/Input-Filter#update-filters-dynamically)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example4) / [Demo Component](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example4.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example4) / [Demo Component](https://github.com/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example4.tsx)
 
 ##### Demo with Localization
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example12) / [Demo Component](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example12) / [Demo Component](https://github.com/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example12.tsx)
 
 
 ### Description
@@ -56,7 +56,7 @@ There are 3 types of select filter
   - this one is less recommended, it is a simple and plain select dropdown. There are no styling applied and will be different in every browser. If you want a more consistent visual UI, it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
 ### SASS Styling
-You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](/slickgrid-stellar/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/styles/_variables.scss#L123) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](/slickgrid-stellar/slickgrid-react/wiki/Styling)
+You can change the `multipleSelect` and `singleSelect` styling with SASS [variables](/ghiscoding/slickgrid-react/blob/master/slickgrid-react/src/slickgrid-react/styles/_variables.scss#L123) for styling. For more info on how to use SASS in your project, read the [Wiki - Styling](/ghiscoding/slickgrid-react/wiki/Styling)
 
 ### How to use Select Filter
 Simply set the flag `filterable` to True and and enable the filters in the Grid Options. Here is an example with a full column definition:
@@ -94,10 +94,10 @@ If you want to load the grid with certain default filter(s), you can use the fol
 - `searchTerms` (array of values)
 
 #### Note
-Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/slickgrid-stellar/slickgrid-react/wiki/Grid-State-&-Preset#grid-presets) for more info.
+Even though the option of `searchTerms` it is much better to use the more powerful `presets` grid options, please refer to the [Grid State & Presets](/ghiscoding/slickgrid-react/wiki/Grid-State-&-Preset#grid-presets) for more info.
 
 **NOTE**
-If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/slickgrid-stellar/slickgrid-react/wiki/Grid-State-&-Preset) from more info.
+If you also have `presets` in the grid options, then your `searchTerms` will be ignored completely (even if it's a different column) since `presets` have higher priority over `searchTerms`. See [Grid State & Grid Presets](/ghiscoding/slickgrid-react/wiki/Grid-State-&-Preset) from more info.
 
 #### Sample
 ```tsx
@@ -313,7 +313,7 @@ const columnDefinitions = [
 ```
 
 #### CLI
-- modify your `react.json` file and import the necessary files, please review the [HOWTO - CLI](/slickgrid-stellar/slickgrid-react/wiki/HOWTO--Step-by-Step#2-for-react-cli-modify-the-reactjson-file) for more info
+- modify your `react.json` file and import the necessary files, please review the [HOWTO - CLI](/ghiscoding/slickgrid-react/wiki/HOWTO--Step-by-Step#2-for-react-cli-modify-the-reactjson-file) for more info
 - modify your `index.html` file and include the proper styling for the custom version of `multiple-select`
 ```html
 <link rel="stylesheet" type="text/css" href="../node_modules/slickgrid-react/dist/lib/multiple-select/multiple-select.css">
@@ -440,7 +440,7 @@ const columnDefinitions = [
 ```
 
 #### Change Default DOMPurify Options (sanitize html)
-If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/slickgrid-stellar/slickgrid-react/wiki/Global-Options) and also take a look at the [GitHub - DOMPurify](https://github.com/cure53/DOMPurify#can-i-configure-it) configurations.
+If you find that the HTML that you passed is being sanitized and you wish to change it, then you can change the default `sanitizeHtmlOptions` property defined in the Global Grid Options, for more info on how to change these global options, see the [Wiki - Global Grid Options](/ghiscoding/slickgrid-react/wiki/Global-Options) and also take a look at the [GitHub - DOMPurify](https://github.com/cure53/DOMPurify#can-i-configure-it) configurations.
 
 ### Installation
 #### WebPack
@@ -562,7 +562,7 @@ For example
 ### Collection Watch
 We can enable the collection watch via the column filter `enableCollectionWatch` flag, or if you use a `collectionAsync` then this will be enabled by default. The collection watch will basically watch for any changes applied to the collection (any mutation changes like `push`, `pop`, `unshift`, ...) and will also watch for the `filter.collection` array replace, when any changes happens then it will re-render the Select Filter with the updated collection list. 
 
-_For a live demo, visit [Example 3](https://slickgrid-stellar.github.io/slickgrid-react-demos/#/slickgrid/example3) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
+_For a live demo, visit [Example 3](https://ghiscoding.github.io/slickgrid-react-demos/#/slickgrid/example3) and click on "Add Item" button, then open the "Prerequisites" Filter and you will see the collection includes the newly added Task._
 
 ```tsx
 const columnDefinitions = [
@@ -579,7 +579,7 @@ const columnDefinitions = [
 ```
 
 ### Filter Options (`MultipleSelectOption` interface)
-All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/slickgrid-stellar/slickgrid-react/blob/master/src/slickgrid-react/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
+All the available options that can be provided as `filterOptions` to your column definitions can be found under this [multipleSelectOption interface](/ghiscoding/slickgrid-react/blob/master/src/slickgrid-react/models/multipleSelectOption.interface.ts) and you should cast your `filterOptions` to that interface to make sure that you use only valid options of the `multiple-select.js` library. 
 
 ```tsx
 filter: {
@@ -688,12 +688,12 @@ const columnDefinitions = [
 
 ### UI Sample
 ##### Filters.multipleSelect
-![Multiple-Select](/slickgrid-stellar/slickgrid-react/blob/master/screenshots/multipleSelectFilter.png)
+![Multiple-Select](/ghiscoding/slickgrid-react/blob/master/screenshots/multipleSelectFilter.png)
 
 ##### Filters.singleSelect
-![Single-Select](/slickgrid-stellar/slickgrid-react/blob/master/screenshots/singleFilter.png)
+![Single-Select](/ghiscoding/slickgrid-react/blob/master/screenshots/singleFilter.png)
 
 ##### Filters.select (regular dropdown select)
 This one is less recommended, it is a plain and simple select dropdown. Depending on your browser, the styling is expected to be different. If you want a more consistent styling, then it's suggested to use the other 2 filters (`multipleSelect` or `singleSelect`)
 
-![Select](/slickgrid-stellar/slickgrid-react/blob/master/screenshots/selectFilter.png)
+![Select](/ghiscoding/slickgrid-react/blob/master/screenshots/selectFilter.png)

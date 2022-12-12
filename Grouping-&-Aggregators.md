@@ -10,7 +10,7 @@
 - [Styling - Change Icons](#styling-change-icons)
 
 ## Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/example13) / [Demo Component](https://github.com/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example13.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/example13) / [Demo Component](https://github.com/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example13.tsx)
 
 ### Description
 Fully dynamic and interactive multi-level grouping with filtering and aggregates that is achieved with the help of the `DataView` object in `SlickGrid`. Each grouping level can have its own aggregates (over child rows, child groups, or all descendant rows). An aggregate can be seen as sub-totals, totals, average, ... or any defined group(s).
@@ -25,7 +25,7 @@ The important thing to understand while working with `SlickGrid` is that Groupin
 These 2 steps go hands in hands, a `groupTotalsFormatter` would have nothing to show if it does not have an `Aggregator`.
 
 ### Setup
-One of the very first thing that you need to do is to provide the `SlickGrid DataView` object to your `ViewModel`. The `DataView` is where we will define all of our Grouping. There are multiple ways to provide the `DataView` (for more info, see [Grid & DataView Events](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Grid-&-DataView-Events)), we will go with the easiest way, which is to use the delegate binding of `on-dataview-created`:
+One of the very first thing that you need to do is to provide the `SlickGrid DataView` object to your `ViewModel`. The `DataView` is where we will define all of our Grouping. There are multiple ways to provide the `DataView` (for more info, see [Grid & DataView Events](https://github.com/ghiscoding/slickgrid-react/wiki/Grid-&-DataView-Events)), we will go with the easiest way, which is to use the delegate binding of `on-dataview-created`:
 
 ##### Component
 
@@ -218,4 +218,4 @@ $group-totals-formatter-bgcolor:        white;
 $group-totals-formatter-font-size:      14px;
 ```
 
-For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/slickgrid-stellar/slickgrid-react/wiki/Styling),
+For more info on SASS styling and variables, please read the [Wiki - SASS Styling](/ghiscoding/slickgrid-react/wiki/Styling),

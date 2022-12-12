@@ -8,13 +8,13 @@
   - [Basic Usage with Object Result (**preferred way**)](#remote-api-basic-with-object-result)
   - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-renderitem--custom-layout-tworows-or-fourcorners)
   - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
-  - [Custom Styling - SASS variables](https://github.com/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss#L141)
+  - [Custom Styling - SASS variables](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss#L141)
 - [Force User Input](#autocomplete---force-user-input)
 - [Animated Gif Demo](#animated-gif-demo)
-  - See the [Editors - Wiki](https://github.com/slickgrid-stellar/slickgrid-react/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
+  - See the [Editors - Wiki](https://github.com/ghiscoding/slickgrid-react/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example3) | [Demo Component](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example3) | [Demo Component](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example3.tsx)
 
 ### Introduction
 AutoComplete is a functionality that let the user start typing characters and the autocomplete will try to give suggestions according to the characters entered. The collection can be a fixed JSON files (collection of strings or objects) or can also be an external remote resource to an external API. For a demo of what that could look like, take a look at the [animated gif demo](#animated-gif-demo) below.
@@ -105,7 +105,7 @@ const columnDefinitions = [
 ```
 
 ### Editor Options (`AutocompleteOption` interface)
-All the available options that can be provided as `editorOptions` to your column definitions can be found under this [AutocompleteOption interface](/slickgrid-stellar/slickgrid-universal/blob/master/packages/common/src/interfaces/autocompleteOption.interface.ts) you can also refer directly to Kraaden Autocomplete [options](https://github.com/kraaden/autocomplete#options).
+All the available options that can be provided as `editorOptions` to your column definitions can be found under this [AutocompleteOption interface](/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/autocompleteOption.interface.ts) you can also refer directly to Kraaden Autocomplete [options](https://github.com/kraaden/autocomplete#options).
 
 ```tsx
 editor: {

@@ -14,7 +14,7 @@
 Almost all grids from the demos are using the auto-resize feature, and the feature does what its name suggest, it resizes the grid to fill entirely within the container it is contained. It also automatically resizes when the user changes its browser size. 
 
 ### Demo
-[Demo Page](https://slickgrid-stellar.github.io/slickgrid-react/#/slickgrid/Example2) / [Demo ViewModel](/slickgrid-stellar/slickgrid-react/blob/master/src/examples/slickgrid/Example2.tsx)
+[Demo Page](https://ghiscoding.github.io/slickgrid-react/#/slickgrid/Example2) / [Demo ViewModel](/ghiscoding/slickgrid-react/blob/master/src/examples/slickgrid/Example2.tsx)
 
 ### Usage
 All you need to do is enable the Grid Option `enableAutoResize: true` and provide necessary information in the `autoResize`, at minimum you should provide your container name. 
@@ -31,10 +31,10 @@ const gridOptions = {
 ```
 
 #### AutoResize Options
-There are multiple options you can pass to the `autoResize` in the Grid Options, you can see them all in the [autoResizeOption.interface](/slickgrid-stellar/slickgrid-react/blob/master/src/slickgrid-react/models/autoResizeOption.interface.ts)
+There are multiple options you can pass to the `autoResize` in the Grid Options, you can see them all in the [autoResizeOption.interface](/ghiscoding/slickgrid-react/blob/master/src/slickgrid-react/models/autoResizeOption.interface.ts)
 
 ### Global `autoResize` options
-If you always use the same configuration over and over (for example your container is always the same name), then I suggest you to look at the [Global Options](/slickgrid-stellar/slickgrid-react/wiki/Global-Options). This is the recommended way of using the auto-resize. 
+If you always use the same configuration over and over (for example your container is always the same name), then I suggest you to look at the [Global Options](/ghiscoding/slickgrid-react/wiki/Global-Options). This is the recommended way of using the auto-resize. 
 
 ### Delay a Grid Resize
 Note that you can also delay the resize via the 1st argument to the `resizeGrid()` call.
@@ -126,7 +126,7 @@ const gridOptions = {
 
 ### Calculate Size by Container or Window Element
 The default way of calculating the available size is by the window element but in some rare case you might need to calculate by the container element.
-So if you do want to calculate the size by the container, then you can write it as shown below (for more info, see Slickgrid-React issue [#175](https://github.com/slickgrid-stellar/slickgrid-react/issues/175))
+So if you do want to calculate the size by the container, then you can write it as shown below (for more info, see Slickgrid-React issue [#175](https://github.com/ghiscoding/slickgrid-react/issues/175))
 
 ```tsx
 const gridOptions = {
