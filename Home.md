@@ -1,11 +1,11 @@
-# slickgrid-react
+# Slickgrid-React
 One of the best javascript datagrid [SlickGrid](https://github.com/mleibman/SlickGrid) which was originally developed by @mleibman is now available to React. I have tried and used a few datagrids and SlickGrid beats most of them in terms of functionalities and performance (it can easily deal with even a million row).
 
 ### Installation 
 Follow the [HOWTO - Step by Step](https://github.com/ghiscoding/slickgrid-react/wiki/HOWTO--Step-by-Step)
 
 ### Bootstrap support
-`Slickgrid-React` works with `Bootstrap 4` and event the last `Bootstrap 5`
+`Slickgrid-React` works with `Bootstrap 4` and event the latest `Bootstrap 5`
 - [Bootstrap 5 demo](https://ghiscoding.github.io/slickgrid-react) / [examples repo](https://github.com/ghiscoding/slickgrid-react-demos/tree/main/bootstrap5-i18n-demo)
 
 ### SlickGrid Source
