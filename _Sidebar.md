@@ -1,6 +1,6 @@
 **Contents**    
     
-* [slickgrid-react Wiki](/ghiscoding/slickgrid-react/wiki)
+* [Slickgrid-React Wiki](/ghiscoding/slickgrid-react/wiki)
     * [HOWTO - Step by Step](/ghiscoding/slickgrid-react/wiki/HOWTO--Step-by-Step)
     * [Exclude 3rd party libs](/ghiscoding/slickgrid-react/wiki/Exclude-3rd-Party-libs)
     * [Export to Excel with SystemJS](/ghiscoding/slickgrid-react/wiki/Export-to-Excel-with-SystemJS)
