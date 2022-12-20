@@ -137,13 +137,7 @@ What we can see from the example, is that it will use all Formatters (when exist
 You can define a custom Excel column width (the width Excel's own width which is not in pixel). You can define a custom width per column (in your column definitions) and/or for the entire grid (in your grid options). 
 
 #### Per Column
-You could set a custom width per column
-```tsx
-const columnDefinitions = [
-  { id: 'firstName', name: 'FirstName', exportColumnWidth: 10, },
-  // ...
-];
-```
+See [Custom Cell Styling](#custom-cell-styling)
 
 #### For the entire Grid
 You could also set a custom width for the entire grid export via the `excelExportOptions`
