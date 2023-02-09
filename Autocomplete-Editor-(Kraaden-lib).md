@@ -6,7 +6,7 @@
 - [Using Remote API](#using-external-remote-api)
   - [Basic Usage](#remote-api-basic)
   - [Basic Usage with Object Result (**preferred way**)](#remote-api-basic-with-object-result)
-  - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-renderitem--custom-layout-tworows-or-fourcorners)
+  - [with `renderItem` + custom Layout (`twoRows` or `fourCorners`)](#remote-api-renderitem-callback--custom-layout-tworows-or-fourcorners)
   - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
   - [Custom Styling - SASS variables](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss#L141)
 - [Force User Input](#autocomplete---force-user-input)
