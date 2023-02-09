@@ -10,6 +10,7 @@
   - [with jQueryUI `_renderItem` callback + custom Layout (`twoRows` or `fourCorners`)](#remote-api-with-jquery-ui-_renderitem-callback--custom-layout-tworows-or-fourcorners)
   - [Custom Styling - SASS variables](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/styles/_variables.scss#L141)
 - [Force User Input](#autocomplete---force-user-input)
+- [How to change drop container dimensions?](#how-to-change-drop-container-dimensions)
 - [Animated Gif Demo](#animated-gif-demo)
   - See the [Editors - Wiki](https://github.com/ghiscoding/slickgrid-react/wiki/Editors) for more general info about Editors (validators, event handlers, ...)
 
