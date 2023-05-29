@@ -10,7 +10,8 @@ In our previous v2.0 release, we dropped jQueryUI and now in v3.0 we are going e
   - React `>=18.0.0`
   - i18next `>=22.5.0`
 - we dropped jQuery requirement
-  - it also required us to rewrite the `multiple-select` (jQuery based lib) into a brand new [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla) lib which is native and has zero dependency
+  - it also required us to rewrite the `multiple-select` (jQuery based lib) into a brand new [`multiple-select-vanilla`](https://github.com/ghiscoding/multiple-select-vanilla) lib which is now native and has zero dependency
+
 ---
 
 ## Changes
