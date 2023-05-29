@@ -38,8 +38,8 @@ If you use any of the Slickgrid-Universal extra dependencies then make sure to u
   "dependencies": {
 -   "@slickgrid-universal/excel-export": "^2.6.4",
 +   "@slickgrid-universal/excel-export": "^3.0.0",
--   "angular-slickgrid": "^2.6.4",
-+   "angular-slickgrid": "^3.0.0",
+-   "slickgrid-react": "^2.6.4",
++   "slickgrid-react": "^3.0.0",
 }
 ```
 
