@@ -8,6 +8,7 @@
   - [on Column Header (title)](#column-header-custom-tooltip-with-headerformatter) with `headerFormatter`
   - [on Column Header row (filter)](#column-header-custom-tooltip-with-headerrowformatter) with `headerRowFormatter`
   - [with regular `[title]` attribute](#regular-tooltip-with-a-title-attribute)
+  - [tooltip text length](#regular-tooltip-max-length)
 - [How to delay the opening of a tooltip?](#how-to-delay-the-opening-of-a-tooltip)
   - [delay a tooltip with Formatter](#delay-a-tooltip-with-formatter)
   - [delay a Regular Tooltip](#delay-a-regular-tooltip)
@@ -168,7 +169,7 @@ This feature is very useful so you probably want to enable this flag globally, b
 
 NOTE: regular tooltip, as opposed to other type of custom tooltip, will be rendered as plain text. You could however change that by enabling this flag `renderRegularTooltipAsHtml: true`
 
-```tsx
+```ts
 // define your custom tooltip in a Column Definition OR Grid Options
 customTooltip: {
   useRegularTooltip: true, // a regular tooltip will search for a "title" attribute in the cell formatter (it won't work without a cell formatter)
@@ -176,6 +177,17 @@ customTooltip: {
   // if you wish to disable auto-tooltip creation when ellipsis (...) shows up, can use this flag
   // useRegularTooltipFromFormatterOnly: true,
 },
+```
+
+#### Regular tooltip max length
+By default the custom tooltip text will be limited, and potentially truncated, to 650 characters in order to keep the tooltip with a size that is not too large. You could change the grid option setting with this
+
+```ts
+this.gridOptions = {
+  customTooltip: {
+    tooltipTextMaxLength: 650,
+  },
+}
 ```
 
 ### How to delay the opening of a tooltip?
