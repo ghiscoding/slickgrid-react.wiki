@@ -2,9 +2,9 @@
 The easiest is to simply clone the [Slickgrid-React-Demos](https://github.com/ghiscoding/slickgrid-react-demos) project and run it from there... or if you really wish to start from scratch then follow the steps below.
 
 ### 1. Install NPM Package
-Install `React`, `Slickgrid-React`, `jQuery 3.x`, `Bootstrap` (or other UI framework) and potentially a font library like `Font-Awesome`
+Install `React`, `Slickgrid-React`, `Bootstrap` (or other UI framework) and potentially a font library like `Font-Awesome`
 ```bash
-npm install --save slickgrid-react jquery bootstrap
+npm install --save slickgrid-react bootstrap
 # or with yarn add
 ```
 _Note: `Bootstrap` and `Font-Awesome` are both optional, you can use any other libs too_
@@ -52,26 +52,10 @@ $row-mouse-hover-color: lightgreen;
 @import '@slickgrid-universal/common/dist/styles/sass/slickgrid-theme-bootstrap.scss';
 ```
 
-### 4. Include it in your App
-#### React `main.js` or `main.ts`
-
-#### Modify `webpack.config.js`
-When using WebPack, you will also need to add jQuery in the global window object, you can do so by modifying your `webpack.config.js` with the following changes
-
-```js
-const { ProvidePlugin } = require('webpack');
-
-module.exports = ... {
-  // ...
-
-  // add jQuery to the global window object
-  new ProvidePlugin({
-      '$': 'jquery',
-      'jQuery': 'jquery',
-      'window.jQuery': 'jquery',
-      'window.$': 'jquery'
-    })
-});
+### 4. Add Flatpickr styling to your App
+#### React `main.tss` or `index.tsx`
+```ts
+import 'flatpickr/dist/flatpickr.min.css';
 ```
 
 ### 5. Install/Setup `I18N` for Localization (optional) 
@@ -86,6 +70,16 @@ If you use multiple locale, you will also need to import necessary Flatpickr Loc
 ### 6. Create a basic grid
 
 ```tsx
+import {
+  SlickgridReactInstance,
+  Column,
+  FieldType,
+  Formatter,
+  Formatters,
+  GridOption,
+  SlickgridReact,
+} from 'slickgrid-react';
+import React from 'react';
 interface Props { }
 
 interface State {
