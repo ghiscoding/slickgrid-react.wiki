@@ -4,7 +4,7 @@
 - [Tree Formatter (with Collapsing icons](#tree-formatter)
 - [Tree Custom Title Formatter](#tree-custom-title-formatter)
 - [Exporting Options (data export to Excel/Text File)](#exporting-options-data-export-to-exceltext-file)
-- [Full List of `treeDataOptions`](/ghiscoding/slickgrid-react/blob/master/packages/common/src/interfaces/treeDataOption.interface.ts)
+- [Full List of `treeDataOptions`](https://github.com/ghiscoding/slickgrid-universal/blob/master/packages/common/src/interfaces/treeDataOption.interface.ts)
 - Filtering Options
   - [`excludeChildrenWhenFilteringTree`](#excludechildrenwhenfilteringtree-boolean-option)
   - [`autoApproveParentItemWhenTreeColumnIsValid`](#autoapproveparentitemwhentreecolumnisvalid-boolean-option)
@@ -321,6 +321,30 @@ this.gridOptions = {
     // autoRecalcTotalsDebounce: 250,
   },
 };
+```
+
+### Tree Data Service Methods
+There are a few methods available from the `TreeDataService` (only listing the important ones below)
+- `getItemCount(x)`: returns item count of a group
+- `getToggledItems()`: returns all toggled items
+- `getCurrentToggleState()`: get the current toggle state that includes the toggled type and toggled items
+- `dynamicallyToggleItemState(x)`: dynamically toggle and change state of certain parent items by providing an array of parentIds 
+- `applyToggledItemStateChanges(x)`: apply different tree toggle state changes (to ALL rows, the entire dataset) by providing an array of parentIds
+
+For example
+```ts
+export class Example1 {
+  reactGrid: SlickgridReactInstance;
+
+  reactGridReady(reactGrid: SlickgridReactInstance) {
+    this.reactGrid = reactGrid;
+  }
+
+  getTreeDataState() {
+    // for example get current Tree Data toggled state
+    console.log(this.reactGrid.getCurrentToggleState());
+  }
+}
 ```
 
 ### Tree Totals Formatter
