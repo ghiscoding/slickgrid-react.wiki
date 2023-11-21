@@ -1,4 +1,4 @@
-###### _requires slickgrid-react >=5.0.0_
+###### _requires slickgrid-react >=3.0.0_
 
 #### Index
 - [Using `collection` or `collectionAsync`](#using-collection-or-collectionasync)
