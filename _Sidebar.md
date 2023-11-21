@@ -22,8 +22,8 @@
       * [Select Dropdown Editor (single/multiple)](/ghiscoding/slickgrid-react/wiki/Select-Dropdown-Editor-(single,multiple))
     * Filters
         * [Input Filter (default)](/ghiscoding/slickgrid-react/wiki/Input-Filter)
-        * [AutoComplete Filter](/ghiscoding/slickgrid-react/wiki/AutoComplete-Filter)
-        * [Autocomplete Filter (Kraaden-lib)](/ghiscoding/slickgrid-react/wiki/AutoComplete-Filter-(Kraaden-lib))
+        * [AutoComplete - deprecated (jQueryUI)](/ghiscoding/slickgrid-react/wiki/AutoComplete-Filter)
+        * [Autocomplete new (Kraaden-lib)](/ghiscoding/slickgrid-react/wiki/AutoComplete-Filter-(Kraaden-lib))
         * [Select Filter (dropdown)](/ghiscoding/slickgrid-react/wiki/Select-Filter)
         * [Compound Filters](/ghiscoding/slickgrid-react/wiki/Compound-Filters)
         * [Range Filters](/ghiscoding/slickgrid-react/wiki/Range-Filters)
