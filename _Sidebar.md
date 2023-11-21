@@ -16,8 +16,8 @@
 * Column Functionalities
     * [Cell Menu (Action Menu)](/ghiscoding/slickgrid-react/wiki/Cell-Menu)
     * [Editors](/ghiscoding/slickgrid-react/wiki/Editors)
-      * [Autocomplete Editor (Kraaden-lib)](/ghiscoding/slickgrid-react/wiki/Autocomplete-Editor-(Kraaden-lib))
-      * [Date](/ghiscoding/slickgrid-react/wiki/Date-Editor-(flatpickr))
+      * [Autocomplete new (Kraaden-lib)](/ghiscoding/slickgrid-react/wiki/Autocomplete-Editor-(Kraaden-lib))
+      * [Date Picker (flatpickr)](/ghiscoding/slickgrid-react/wiki/Date-Editor-(flatpickr))
       * [LongText (textarea)](/ghiscoding/slickgrid-react/wiki/LongText-Editor-(textarea))
       * [Select Dropdown Editor (single/multiple)](/ghiscoding/slickgrid-react/wiki/Select-Dropdown-Editor-(single,multiple))
     * Filters
