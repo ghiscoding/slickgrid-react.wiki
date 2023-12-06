@@ -36,10 +36,12 @@
 * Localization
     * [with I18N](/ghiscoding/slickgrid-react/wiki/Localization)
     * [with Custom Single Locale](/ghiscoding/slickgrid-react/wiki/Localization-with-Custom-Locales)
+* Events
+    * [[Available Events]]
+    * [On Events](/ghiscoding/slickgrid-react/wiki/Grid-&-DataView-Events)
 * Grid Functionalities
     * [Auto-Resize / Resizer Service](/ghiscoding/slickgrid-react/wiki/Grid-Auto-Resize)
     * [Resize by Cell Content](/ghiscoding/slickgrid-react/wiki/Resize-by-Cell-Content)
-    * [On Events](/ghiscoding/slickgrid-react/wiki/Grid-&-DataView-Events)
     * [Add/Delete/Update or Highlight item](/ghiscoding/slickgrid-react/wiki/Add,-Update-or-Highlight-a-Datagrid-Item)
     * [Dynamically Change Row CSS Classes](/ghiscoding/slickgrid-react/wiki/Dynamically-Add-CSS-Classes-to-Item-Rows)
     * [Column Picker](/ghiscoding/slickgrid-react/wiki/Column-Picker)
