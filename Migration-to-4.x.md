@@ -32,7 +32,7 @@ If you use any of the Slickgrid-Universal extra dependencies then make sure to u
 -   "@slickgrid-universal/excel-export": "^3.7.1",
 +   "@slickgrid-universal/excel-export": "^4.0.1",
 -   "slickgrid-react": "^3.6.0",
-+   "slickgrid-react": "^4.0.1",
++   "slickgrid-react": "^4.0.0",
 }
 ```
 
