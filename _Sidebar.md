@@ -3,6 +3,7 @@
 * [Slickgrid-React Wiki](/ghiscoding/slickgrid-react/wiki)
     * [Migration Guide to 3.x](/ghiscoding/slickgrid-react/wiki/Migration-to-3.x)
     * [Migration Guide to 4.x](/ghiscoding/slickgrid-react/wiki/Migration-to-4.x)
+    * [Migration Guide to 5.x](/ghiscoding/slickgrid-react/wiki/Migration-to-5.x)
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/slickgrid-react/wiki/HOWTO--Step-by-Step)
     * [Exclude 3rd party libs](/ghiscoding/slickgrid-react/wiki/Exclude-3rd-Party-libs)
