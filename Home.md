@@ -5,7 +5,7 @@ One of the best JavaScript data grid [SlickGrid](https://github.com/mleibman/Sli
 Follow the [HOWTO - Step by Step](https://github.com/ghiscoding/slickgrid-react/wiki/HOWTO--Step-by-Step)
 
 ### Bootstrap support
-`Slickgrid-React` works with `Bootstrap 4` and event the latest `Bootstrap 5`
+`Slickgrid-React` works with `Bootstrap 4` and event the latest `Bootstrap 5` or any other UI framework
 - [Bootstrap 5 demo](https://ghiscoding.github.io/slickgrid-react) / [examples repo](https://github.com/ghiscoding/slickgrid-react-demos/tree/main/bootstrap5-i18n-demo)
 
 ### SlickGrid Source
