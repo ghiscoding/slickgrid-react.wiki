@@ -36,7 +36,7 @@ We are changing the `columnDefinitions` and `gridOptions` attribute names to muc
 
 ## Column Functionalities
 
-### Date Editor/Filter
+### Date Editor/Filter (flat config)
 Vanilla-Calendar-Pro was upgraded to v3.0 and the main breaking change is that they migrated to flat config (instead of complex object config) and this mean that if you use any of their option, then you'll have to update them to be flat.
 
 The biggest change that you will most probably have to update is the min/max date setting when using the `'today'` shortcut as shown below:
