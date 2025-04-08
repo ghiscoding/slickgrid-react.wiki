@@ -10,13 +10,28 @@ We're skipping versions 6-8 and going straight to v9.0 because some of the wrapp
   - Node v20.0+
   - upgrade Vanilla-Calendar-Pro to v3 with flat config
   - simplified grid inputs (`columnDefinitions` => `columns`, `gridOptions` => `options`)
-- `i18next` is now totally optional
+- [`i18next` is now totally optional](#i18next-is-now-optional)
+- [shorter attribute names](#shorter-attribute-names)
 - skipping v6-8 and going straight to v9.0
 
 
 > **Note:** if you come from an earlier version, please make sure to follow each migrations in their respected order (review previous migration guides)
 
 ## Changes
+
+### Shorter Attribute Names
+We are changing the `columnDefinitions` and `gridOptions` attribute names to much simpler single world names. Basically, I'm not exactly sure why I chose the long name when I created the library, but going forward, I think would be much simpler to use single name attributes (which can help slightly with build size)
+
+```diff
+<SlickgridReact
+    gridId="grid2"
+-   columnDefinitions={columnDefinitions}
+-   gridOptions={gridOptions}
++   columns={columnDefinitions}
++   options={gridOptions}
+    dataset={dataset}
+/>
+```
 
 ## Column Functionalities
 
