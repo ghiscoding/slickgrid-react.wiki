@@ -44,7 +44,7 @@ The biggest change that you will most probably have to update is the min/max dat
 import { type VanillaCalendarOption } from '@slickgrid-universal/common';
 
 prepareGrid() {
-  this.columnDefinitions = [{
+  columnDefinitions = [{
     id: 'finish', field: 'finish', name: 'Finish',
     editor: {
       model: Editors.date,
