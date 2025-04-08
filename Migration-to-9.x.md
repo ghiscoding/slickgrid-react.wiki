@@ -47,7 +47,7 @@ prepareGrid() {
 
 ### `i18next` is now optional
 
-With this new release, we are making `i18next` totally optional, which can help reduce bundle size for users that only use a single locale. However, for the users who still need `i18next`, then you will need to provide the `i18n` instance to the library as shown in the code change below:
+With this new release, we are making `i18next` totally optional, which can help reduce bundle size for users that only use a single locale. However, for the users who still need `i18next`, then you will need to provide the `i18n` instance to the library as shown in the code change below. Note that if you forget to apply the change, as shown below, then an error will now be thrown to help you fix it.
 
 ```diff
 // index.tsx
