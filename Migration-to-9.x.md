@@ -8,6 +8,7 @@ We're skipping versions 6-8 and going straight to v9.0 because some of the wrapp
 #### Major Changes - Quick Summary
 - minimum requirements bump
   - Node v20.0+
+  - **React 19**
   - upgrade Vanilla-Calendar-Pro to v3 with flat config
   - simplified grid inputs (`columnDefinitions` => `columns`, `gridOptions` => `options`)
 - [`i18next` is now totally optional](#i18next-is-now-optional)
