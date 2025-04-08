@@ -77,9 +77,7 @@ i18n.use(initReactI18next)
 const root = createRoot(document.getElementById('main')!);
 root.render(
 + <I18nextProvider value={i18n}>
-    <HashRouter>
-      <App />
-    </HashRouter>
+    <App />
 + </I18nextProvider>
 );
 ```
