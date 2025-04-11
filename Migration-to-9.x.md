@@ -43,6 +43,7 @@ function reactGridReady(reactGrid: SlickgridReactInstance) {
 -  reactGrid.groupingService.renderPreHeaderRowGroupingTitles();
 +  reactGrid.headerGroupingService.renderPreHeaderRowGroupingTitles();
 }
+```
 
 ### Grid Options
 
