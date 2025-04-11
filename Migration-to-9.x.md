@@ -22,7 +22,7 @@ We're skipping versions 6-8 and going straight to v9.0 because some of the wrapp
 
 ### Removed @deprecated code
 
-`colspanCallback` was deprecated and removed, please use the `globalItemMetadataProvider` instead
+1. `colspanCallback` was deprecated and removed, please use the `globalItemMetadataProvider` instead
 
 ```diff
 gridOptions = {
@@ -34,6 +34,15 @@ gridOptions = {
 + }
 }
 ```
+
+2. `groupingService` from `SlickgridReactInstance` was deprecate and removed, but I would be very surprised if anyone used it. Simply use `headerGroupingService` instead.
+
+```diff
+function reactGridReady(reactGrid: SlickgridReactInstance) {
+  reactGridRef.current = reactGrid;
+-  reactGrid.groupingService.renderPreHeaderRowGroupingTitles();
++  reactGrid.headerGroupingService.renderPreHeaderRowGroupingTitles();
+}
 
 ### Grid Options
 
