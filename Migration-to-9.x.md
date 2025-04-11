@@ -45,7 +45,7 @@ function reactGridReady(reactGrid: SlickgridReactInstance) {
 }
 ```
 
-3. Row Detail `itemDetail` property is removed, just use `item` (there's no reason to keep duplicate props)
+3. Row Detail `itemDetail` property is removed, just use `item` (there's no reason to keep duplicate props). The `parent` property was also renamed as `parentRef`
 
 ```diff
 const gridOptions = {
@@ -56,6 +56,12 @@ const gridOptions = {
 +   onAsyncResponse: (e, args) => console.log('before toggling row detail', args.item),
   },
 };
+
+// `parent` renamed as `parentRef`
+function callParentMethod(model: any) {
+-  this.parent!.showFlashMessage(`We just called Parent Method from the Row Detail Child Component on ${model.title}`);
++  this.parentRef!.showFlashMessage(`We just called Parent Method from the Row Detail Child Component on ${model.title}`);
+}
 ```
 
 ### Grid Options
