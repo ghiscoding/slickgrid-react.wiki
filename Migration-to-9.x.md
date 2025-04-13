@@ -14,7 +14,7 @@ We're skipping versions 6-8 and going straight to v9.0 because some of the wrapp
 - [`i18next` is now totally optional](#i18next-is-now-optional)
 - [shorter attribute names](#shorter-attribute-names)
 - skipping v6-8 and going straight to v9.0
-
+- now using `clipboard` API, used in ExcelCopyBuffer/ContextMenu/CellCopy, which might requires end user permissions
 
 > **Note:** if you come from an earlier version, please make sure to follow each migrations in their respected order (review previous migration guides)
 
