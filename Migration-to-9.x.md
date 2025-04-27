@@ -177,6 +177,8 @@ The `GridService` has CRUD methods that were sometime returning a single item an
 - `onItemUpdated` renamed to `onItemsUpdated`
 - `onItemUpserted` renamed to `onItemsUpserted`
 
+---
+
 ## Future Changes
 ### Deprecated Code (to be removed in next major)
 
@@ -189,3 +191,4 @@ columns = [{
 + type: 'number',
 }];
 ```
+> Note that migrating from `FieldType` to string types was already doable since couple years already 
