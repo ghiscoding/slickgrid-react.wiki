@@ -10,9 +10,9 @@ I'm skipping versions 6-8 and going straight to v9.0 because some of the wrapper
 - minimum requirements bump
   - React 19
   - Node v20.0+
-  - i18next v25+ (when installed)
 - upgrade Vanilla-Calendar-Pro to v3 with [flat config](#date-editorfilter-flat-config)
 - [`i18next` is now totally optional](#i18next-is-now-optional)
+  - requires i18next v25+ (when installed)
 - [shorter attribute names](#shorter-attribute-names)
 - skipping v6-8 and going straight to v9.0
 - now using `clipboard` API, used in ExcelCopyBuffer/ContextMenu/CellCopy, which might requires end user permissions
