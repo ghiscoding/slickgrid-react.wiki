@@ -1,10 +1,10 @@
 ## Embracing ESM-only builds ⚡ (WIP)
 
-This new release is focused around 2 things, we now ship ESM-only builds (in other words, CommonJS builds are fully dropped and only ESM will remain), this move should help decrease the production build size a little more (at the minimum, npm download size would be cut in half). The other big change is an internal one which is an organizational one, we're moving all framework wrappers directly into Slickgrid-Universal (Angular, Aurelia, React and Vue wrappers are now all located under the [frameworks/](https://github.com/ghiscoding/slickgrid-universal/tree/master/frameworks/) folder), this will help tremendously with the project maintenance (any new PR will now run for all frameworks all at once (catching bugs early), publishing a new version is becoming a single click execution for all frameworks all at once, and finally having a single codebase to test & troubleshoot any wrapper, etc... will be just so much easier to handle).
+This new release is focused around 2 things, we now ship ESM-only builds (in other words, CommonJS builds are fully dropped and only ESM will remain), this move should help decrease the production build size a little more (at the minimum, npm download size would be cut in half). The other big change is an internal one which is an organizational one, I'm moving all framework wrappers directly into Slickgrid-Universal (Angular, Aurelia, React and Vue wrappers are now all located under the same [frameworks/](https://github.com/ghiscoding/slickgrid-universal/tree/master/frameworks/) folder), this will help tremendously with the project maintenance (any new PR will now run for all frameworks all at once (catching bugs early), publishing a new version is becoming a single click execution for all frameworks all at once, and finally having a single codebase to test & troubleshoot any wrapper, etc... will be just so much easier to handle).
 
 Wait, what happened to version 6-8? 
 
-We're skipping versions 6-8 and going straight to v9.0 because some of the wrappers (Angular-Slickgrid, Aurelia-Slickgrid) were already at v8.x and so the next available major version bump is v9.0
+I'm skipping versions 6-8 and going straight to v9.0 because some of the wrappers (Angular-Slickgrid, Aurelia-Slickgrid) were already at v8.x and so the next available major version bump is v9.0
 
 #### Major Changes - Quick Summary
 - minimum requirements bump
@@ -81,7 +81,7 @@ this.gridOptions = {
 };
 ```
 
-5. for Header Menu, we had 2 similar events `onHeaderMenuHideColumns` and `onHideColumns` that were doing the same thing, so `onHeaderMenuHideColumns` was dropped
+5. for Header Menu, we had 2 similar events `onHeaderMenuHideColumns` and `onHideColumns` that were basically doing the same thing, and so I dropped `onHeaderMenuHideColumns`
 
 ```diff
 - onHeaderMenuHideColumns
@@ -106,7 +106,7 @@ this.gridOptions = {
 > Please note that you will have to change the default to `rowTopOffsetRenderType: 'top'` when using either RowSpan and/or Row Detail features.
 
 ### Shorter Attribute Names
-We are changing the `columnDefinitions` and `gridOptions` attribute names to much simpler single world names. Basically, I'm not exactly sure why I chose the long name when I created the library, but going forward, I think would be much simpler to use single name attributes (which can help slightly with build size)
+We are changing the `columnDefinitions` and `gridOptions` attribute names to much simpler single word names. Basically, I'm not exactly sure why I chose the long name in the past, but going forward, I think it would be much simpler to use single name attributes (which can help slightly with build size)
 
 ```diff
 <SlickgridReact
@@ -148,7 +148,7 @@ prepareGrid() {
 
 ### `i18next` is now optional
 
-With this new release, we are making `i18next` totally optional, which can help reduce bundle size for users that only use a single locale. However, for the users who still need `i18next`, then you will need to provide the `i18n` instance to the library as shown in the code change below. Note that if you forget to apply the change, as shown below, then an error will now be thrown to help you fix it.
+With this new release, I am making the `i18next` dependency totally optional, which can help reduce bundle size for users that only use a single locale. However, for the users who still need `i18next`, then you will need to provide the `i18n` instance to the library as shown in the code change below. Note that if you forget to apply the change, as shown below, then an error will now be thrown to help you fix it.
 
 ```diff
 // index.tsx
@@ -170,7 +170,7 @@ root.render(
 
 ## Services
 
-The `GridService` has CRUD methods that were sometime returning a single item and other times an array of items and for that reason we had to rely on code like `onItemAdded.subscribe(item => { const items = Array.isArray(item) ? item : [item] }`. So for that reason, I decided to change the event names to plural and always return an array of items which is a lot more predictable.
+The `GridService` has CRUD methods that were sometime returning a single item and other times an array of items, and for that reason we had to rely on code like `onItemAdded.subscribe(item => { const items = Array.isArray(item) ? item : [item] }`. So for that reason, I decided to change the event names to plural and always return an array of items which is a lot more predictable.
 
 - `onItemAdded` renamed to `onItemsAdded`
 - `onItemDeleted` renamed to `onItemsDeleted`
@@ -182,7 +182,7 @@ The `GridService` has CRUD methods that were sometime returning a single item an
 ## Future Changes
 ### Deprecated Code (to be removed in next major)
 
-When I created the project, I used a few TypeScript Enums and I though it was great but it turns out that all these Enums end up in the final transpiled JS bundle. So in the next major, I'm planning to remove a few of these Enums and replace them with string literal types. You should consider using string types as much as possible in all your new grids, for example:
+So when I created the project, I used a few TypeScript Enums and I though this was great but it turns out that all of these Enums end up in the final transpiled JS bundle. So in the next major, I'm planning to remove some of these Enums and replace them with string literal types (`type` instead of `enum`). So you should consider using string types as much and as soon as possible in all your new grids. Note that at the moment, these are only deprecations, and will only be dropped in the future (not now, but you should still consider this for the future), for example:
 
 ```diff
 columns = [{
@@ -191,4 +191,4 @@ columns = [{
 + type: 'number',
 }];
 ```
-> Note that migrating from `FieldType` to string types was already doable since couple years already 
+> Note that migrating from `FieldType` to string types was already doable for the past couple years, so this one is far from new.
