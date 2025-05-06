@@ -8,7 +8,7 @@ I'm skipping versions 6-8 and going straight to v9.0 because some of the wrapper
 
 #### Major Changes - Quick Summary
 - minimum requirements bump
-  - React v19
+  - React v19+
   - Node v20+
 - upgrade Vanilla-Calendar-Pro to v3 with [flat config](#date-editorfilter-flat-config)
 - [`i18next` is now totally optional](#i18next-is-now-optional)
